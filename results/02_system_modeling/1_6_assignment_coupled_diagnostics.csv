@@ -1,0 +1,39 @@
+﻿diagnostic,value
+algorithm,coupled MSA/BPR assignment and five-mode logit
+modal_feedback,True
+runtime_s,57.91516320896335
+iterations,20
+max_iterations,64
+min_iterations,8
+relative_l1_threshold,0.1
+flow_gap_threshold,0.1
+demand_gap_threshold,0.1
+final_relative_l1_flow_change,0.009544405013093246
+final_relative_l1_demand_change,0.003158374745228621
+stopping_rule_met,True
+od_threshold_veh_h,0.0
+passthrough_fraction,0.05
+drive_occupancy,1.14
+passenger_demand_multiplier,1.0
+road_freight_multiplier,1.0
+requested_total_vehicles,112062.45092045532
+drive_vehicle_trips,69597.05425977006
+npvm_background_trips,17152.521390399997
+external_endpoint_background_trips,25312.875270285233
+assignment_vehicle_trips,112062.45092045532
+demand_component_scope,retained corridor OD before assignment cutoff
+served_vehicles,110352.94746648242
+unserved_vehicles,0.0
+unserved_od_pairs,0
+total_delay_hours,6612.09968229059
+total_vkt,771618.9052049187
+total_vht,21487.344370325405
+avg_speed_kph,35.91038947886668
+corridor_delay_feedback,OD-specific local-network delay added to the fixed whole-trip drive skim
+stopping_rule,road_relative_gap
+road_gap_threshold,0.02
+check_every,4
+final_road_relative_gap_feasible_averaged_od,0.01653800384875583
+convergence_check_history,"[{'iteration': 8, 'road_relative_gap_feasible_averaged_od': 0.034458770413824245, 'averaged_assigned_feasible_vehicles': 113423.66682007174}, {'iteration': 12, 'road_relative_gap_feasible_averaged_od': 0.027325905031615094, 'averaged_assigned_feasible_vehicles': 110663.1905935489}, {'iteration': 16, 'road_relative_gap_feasible_averaged_od': 0.020858634896916566, 'averaged_assigned_feasible_vehicles': 109902.4948648536}, {'iteration': 20, 'road_relative_gap_feasible_averaged_od': 0.01653800384875583, 'averaged_assigned_feasible_vehicles': 109866.92969281274}]"
+termination_reason,converged
+unserved_share_of_routing_demand,0.0

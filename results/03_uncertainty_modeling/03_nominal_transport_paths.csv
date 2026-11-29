@@ -1,0 +1,6 @@
+﻿parameter,Year 1,Year 40,training minimum,training maximum
+PASSENGER_DEMAND_GROWTH,0.0,0.2,-0.2,0.5
+PT_ASC_SHIFT,0.0,0.1,0.0,0.1
+BIKE_ASC_SHIFT,0.0,0.2,-0.5,1.0
+EBIKE_SHARE,0.3,0.6,0.3,0.8
+ROAD_FREIGHT_GROWTH,0.0,0.1,0.0,0.1

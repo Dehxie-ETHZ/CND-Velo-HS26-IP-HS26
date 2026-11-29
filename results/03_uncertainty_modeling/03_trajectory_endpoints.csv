@@ -1,0 +1,6 @@
+﻿uncertainty,category,transient,Year 1 status,Year 1 (u=.5),Year 40 (u=.5),Year 40 (u=.1),Year 40 (u=.9)
+PASSENGER_DEMAND_GROWTH,transport_modelling,True,Fixed starting value,0.0,0.1741657386773941,-0.032667994693184904,0.3550862325381056
+BIKE_ASC_SHIFT,transport_modelling,True,Fixed starting value,0.0,0.2254033307585166,-0.17596296507960701,0.6535898384862247
+EBIKE_SHARE,transport_modelling,True,Fixed starting value,0.3,0.6000000000000001,0.4894427190999916,0.7105572809000085
+OPEX_MULTIPLIER,post_modelling,False,Sampled from Year 1,1.0,1.0,0.6,1.4
+CAPEX_MULTIPLIER,post_modelling,False,Sampled from Year 1,1.0,1.0,0.8894427190999916,1.1105572809000084

@@ -1,0 +1,23 @@
+﻿Stage,Type,Intervention,Spatial scope,Effects
+1,railway_expansions,Corridor service frequency,15 area pairs | both directions,No numerical effects
+1,bike_highways,Bike Highway Limmattal Corridor (Main Axis),43472 area pairs | both directions,"travel_time_reduction_pct=12.0, speed_increase_pct=10.0, distance_reduction_pct=5.0"
+1,bike_highways,Major Underpass 1 (24301018 ↔ 24301022),1 area pairs | both directions,"travel_time_reduction_pct=20.0, speed_increase_pct=15.0, distance_reduction_pct=10.0"
+1,bike_highways,Major Underpass 2 (24301022 ↔ 25101001),1 area pairs | both directions,"travel_time_reduction_pct=20.0, speed_increase_pct=15.0, distance_reduction_pct=10.0"
+1,bike_highways,Major Underpass 3 (24701009 ↔ 24701013),1 area pairs | both directions,"travel_time_reduction_pct=20.0, speed_increase_pct=15.0, distance_reduction_pct=10.0"
+2,railway_expansions,Corridor service frequency,15 area pairs | both directions,No numerical effects
+2,bike_highways,Minor Underpass 1 (24301014 ↔ 24301005),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+2,bike_highways,Minor Underpass 2 (24301005 ↔ 24301018),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+2,bike_highways,Minor Underpass 3 (24301018 ↔ 24301016),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+2,bike_highways,Minor Underpass 4 (24701010 ↔ 24701016),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+2,bike_highways,Minor Underpass 5 (24701017 ↔ 24701020),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+3,railway_expansions,Corridor service frequency,15 area pairs | both directions,No numerical effects
+3,bike_highways,Bike Highway Limmattal Corridor (Main Axis),43472 area pairs | both directions,"travel_time_reduction_pct=12.0, speed_increase_pct=10.0, distance_reduction_pct=5.0"
+3,bike_highways,Major Underpass 1 (24301018 ↔ 24301022),1 area pairs | both directions,"travel_time_reduction_pct=20.0, speed_increase_pct=15.0, distance_reduction_pct=10.0"
+3,bike_highways,Major Underpass 2 (24301022 ↔ 25101001),1 area pairs | both directions,"travel_time_reduction_pct=20.0, speed_increase_pct=15.0, distance_reduction_pct=10.0"
+3,bike_highways,Major Underpass 3 (24701009 ↔ 24701013),1 area pairs | both directions,"travel_time_reduction_pct=20.0, speed_increase_pct=15.0, distance_reduction_pct=10.0"
+3,bike_highways,Minor Underpass 1 (24301014 ↔ 24301005),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+3,bike_highways,Minor Underpass 2 (24301005 ↔ 24301018),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+3,bike_highways,Minor Underpass 3 (24301018 ↔ 24301016),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+3,bike_highways,Minor Underpass 4 (24701010 ↔ 24701016),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+3,bike_highways,Minor Underpass 5 (24701017 ↔ 24701020),1 area pairs | both directions,"travel_time_reduction_pct=15.0, speed_increase_pct=10.0"
+3,bike_highways,Corridor Synergy (Continuous Grade-Separated Route),43472 area pairs | both directions,"travel_time_reduction_pct=4.0, speed_increase_pct=3.0"

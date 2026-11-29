@@ -1,0 +1,58 @@
+﻿gate_id,node_id,direction,highway,capacity_vph
+G01,1670,entry + exit,primary,1200.0
+G02,2096,entry + exit,primary,1200.0
+G03,5642,exit,motorway,7850.0
+G04,5939,entry + exit,secondary,1600.0
+G05,4841,entry + exit,primary,2100.0
+G06,4099,entry,motorway,4000.0
+G07,5185,entry + exit,secondary,1000.0
+G08,7072,entry,motorway,4000.0
+G09,5669,entry + exit,secondary,1000.0
+G10,5699,exit,motorway,4000.0
+G11,4948,entry + exit,secondary,2600.0
+G12,5046,entry + exit,secondary,1000.0
+G13,675,entry + exit,primary,1200.0
+G14,6099,entry + exit,primary,3200.0
+G15,14,exit,motorway,4000.0
+G16,6151,entry + exit,secondary,1600.0
+G17,5267,entry + exit,secondary,2600.0
+G18,5306,exit,secondary,1600.0
+G19,5298,entry,motorway_link,1700.0
+G20,4843,exit,motorway,7850.0
+G21,10130,entry + exit,secondary,1000.0
+G22,8354,entry + exit,secondary,1000.0
+G23,10254,entry + exit,secondary,2600.0
+G24,8415,entry + exit,secondary,1600.0
+G25,9750,entry + exit,tertiary,1500.0
+G26,8440,entry + exit,residential,900.0
+G27,8451,exit,motorway,1700.0
+G28,1242,entry + exit,residential,700.0
+G29,8458,entry + exit,residential,700.0
+G30,8506,entry + exit,tertiary,1500.0
+G31,8711,entry + exit,residential,700.0
+G32,8517,entry + exit,tertiary,900.0
+G33,8532,entry + exit,unclassified,700.0
+G34,5458,entry + exit,secondary,1600.0
+G35,8580,entry + exit,tertiary,1500.0
+G36,8647,entry + exit,residential,1600.0
+G37,8724,entry + exit,residential,700.0
+G38,2860,exit,motorway,5800.0
+G39,10461,entry + exit,primary,1200.0
+G40,1126,entry + exit,tertiary,900.0
+G41,5852,entry,motorway,1700.0
+G42,8865,entry + exit,residential,900.0
+G43,6938,entry,secondary,1000.0
+G44,8971,entry + exit,secondary,1600.0
+G45,10353,entry + exit,unclassified,700.0
+G46,9188,entry + exit,tertiary,900.0
+G47,10536,entry,residential,1100.0
+G48,9816,entry + exit,primary,2100.0
+G49,9278,entry + exit,secondary,1600.0
+G50,10213,entry + exit,tertiary,900.0
+G51,9881,entry + exit,primary,2100.0
+G52,9880,entry + exit,residential,700.0
+G53,9976,entry + exit,residential,700.0
+G54,10740,entry + exit,secondary,1600.0
+G55,4082,entry + exit,tertiary,900.0
+G56,10427,entry + exit,primary,1200.0
+G57,7070,entry,motorway,5800.0

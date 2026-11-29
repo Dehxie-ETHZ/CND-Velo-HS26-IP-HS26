@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "inputs": {
+    "/Users/dehaoxie/REIS/\u57fa\u7840\u8bbe\u65bd\u89c4\u5212/IP-HS26-MehrSpur-CaseStudy/CND-Velo-HS26-IP-HS26/data/transport/prepared/zones.parquet": {
+      "size": 2476108,
+      "mtime_ns": 1791287193719938158
+    },
+    "/Users/dehaoxie/REIS/\u57fa\u7840\u8bbe\u65bd\u89c4\u5212/IP-HS26-MehrSpur-CaseStudy/CND-Velo-HS26-IP-HS26/data/transport/prepared/demand.pkl.gz": {
+      "size": 14254547,
+      "mtime_ns": 1791287189243096918
+    },
+    "/Users/dehaoxie/REIS/\u57fa\u7840\u8bbe\u65bd\u89c4\u5212/IP-HS26-MehrSpur-CaseStudy/CND-Velo-HS26-IP-HS26/data/transport/prepared/skims.pkl.gz": {
+      "size": 44954704,
+      "mtime_ns": 1791287179373678406
+    },
+    "/Users/dehaoxie/REIS/\u57fa\u7840\u8bbe\u65bd\u89c4\u5212/IP-HS26-MehrSpur-CaseStudy/CND-Velo-HS26-IP-HS26/data/transport/prepared/assignment_network.pkl": {
+      "size": 6133712,
+      "mtime_ns": 1791287191658551767
+    }
+  }
+}

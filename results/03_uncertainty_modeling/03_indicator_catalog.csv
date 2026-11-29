@@ -1,0 +1,23 @@
+﻿,label,unit,format,direction,definition,requirement,available
+pt_share,PT share (strategic PKM),%,percent,higher,Common-distance-weighted PT share for reporting-area modeled trips at or above MIN_STRATEGIC_PKM_DISTANCE.,,True
+car_share,Car share (strategic PKM),%,percent,lower,Common-distance-weighted car share for the same strategic trip population.,,True
+bike_share,Cycling share (strategic PKM),%,percent,higher,Common-distance-weighted cycling share for the same strategic trip population.,,True
+walk_share,Walking share (strategic PKM),%,percent,higher,Common-distance-weighted walking share for the same strategic trip population.,,True
+pt_share_trips,PT trip share,%,percent,higher,"Share of reporting-area modeled peak person-trips, including short trips.",,True
+car_share_trips,Car trip share,%,percent,lower,"Share of reporting-area modeled peak person-trips, including short trips.",,True
+bike_share_trips,Cycling trip share,%,percent,higher,"Share of reporting-area modeled peak person-trips, including short trips.",,True
+walk_share_trips,Walking trip share,%,percent,higher,"Share of reporting-area modeled peak person-trips, including short trips.",,True
+pt_journey_time_min,Average PT journey time,min/trip,,lower,In-vehicle + waiting + access + egress + transfer-walking time per reporting-area modeled PT passenger. Excludes crowding and supplementary passengers; passenger composition can change across plans.,,True
+avg_travel_time_min,Average car/PT in-vehicle time + road delay,min/trip,,lower,"Combined car/PT peak average, excluding PT waiting/walking.",,True
+congestion_delay_hours,Road delay,person-hours/year,,lower,"Modeled passenger-car delay, converted using the configured peak hours and equivalent days.",,True
+co2_tonnes,Operating CO2 (car + rail),tonnes/year,,lower,Passenger-car and supplied rail-service operating emissions; excludes construction emissions.,,True
+car_vehicle_km,Passenger-car distance,vehicle-km/year,,lower,Modeled passenger-car distance divided by occupancy and annualized; excludes background vehicle-km.,,True
+pt_daily_trips,Modeled PT demand,person-trips/day,,context,Reporting-area modeled peak PT passengers divided by PT_PEAK_SHARE; excludes supplementary passengers.,,True
+total_peak_trips,Total modeled peak demand,person-trips/peak hour,,context,All modes combined; infrastructure changes redistribute this OD demand across modes.,,True
+total_demand,Annual trip equivalents,person-trips/year,,context,"Sum of mode-specific annual trip equivalents. Changes can reflect modal conversion factors, not induced demand.",,True
+section_reference_minutes,Section reference journey,min,,lower,Fixed-reference journey time for the selected mode (PT in-vehicle time for this rail section); not a passenger-wide mean.,section,False
+section_modeled_daily,Modeled section flow,person-trips/day,,context,"Modeled journeys covered by the section recipe, using its mode's peak-to-daily conversion.",section,False
+section_external_daily,Supplementary section flow,person-trips/day,,context,Configured external cohort with its specified growth; zero when external flows are disabled.,section,False
+section_combined_daily,Combined section flow,person-trips/day,,context,Modeled plus supplementary journeys covered by the counting section.,section,False
+section_load_ratio,Peak section load/capacity,ratio,,lower,Combined peak passengers divided by the stage's comfort threshold; not measured seating capacity.,crowding,False
+section_crowding_penalty_min,Peak crowding penalty,equivalent min,,lower,"(Crowding multiplier - 1) times section reference minutes; discomfort, not extra physical journey time.",crowding,False

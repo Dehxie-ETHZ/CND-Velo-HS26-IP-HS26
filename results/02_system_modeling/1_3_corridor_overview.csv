@@ -1,0 +1,22 @@
+﻿,value
+name,Velo
+buffer_m,500.0
+max_gates,100
+gate_separation_m,500.0
+internal_zones,409
+local_links,15015
+local_nodes,6704
+candidate_boundary_nodes,193
+excluded_zone_access_frontier_links,58
+routing_extension_links,63
+routing_extension_nodes,42
+routing_extension_zone_ids,"['16101007', '19101005', '19501001', '24401005', '24801003', '6601001', '6601003', '6601009', '6901001', '6901002', '6901007', '6901008', '6901015', '9601012', '9601014']"
+routing_nodes_outside_polygon,33
+eligible_boundary_nodes,170
+excluded_unreachable_boundary_nodes,"[8347, 10062, 10781, 8357, 8366, 8370, 9963, 8560, 10203, 8559, 8794, 9194, 9348, 9342, 9978, 9548, 10026, 9792, 9793, 9790, 9828, 9829, 9227]"
+excluded_unreachable_gate_directions,46
+internal_zone_reachability,mutually reachable
+selected_gates,57
+entry_gates,50
+exit_gates,50
+gate_definition,retained endpoint of a directed routing-frontier link

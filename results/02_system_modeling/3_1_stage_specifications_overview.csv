@@ -1,0 +1,5 @@
+﻿Stage,Name,Rail,Bike,Hubs,Road,Headway (min),Section saving (min),PT capacity,Incremental CAPEX (CHF),Incremental OPEX (CHF/year),Construction emissions (total tCO2e)
+0,Stage 0 – Baseline Network,0,0,0,0,20.0,0.0,11352.0,0.0,0.0,0.0
+1,Stage 1 – Bike Highway Roll-out + 3 Major Underpasses,1,4,0,0,20.0,0.0,11352.0,28422872.0,568457.4400000001,2500.0
+2,Stage 2 – 5 Additional Minor Underpasses,1,5,0,0,20.0,0.0,11352.0,2688120.0,53762.4,500.0
+3,Both stages - Tunnel and Hubs,1,10,0,0,20.0,0.0,11352.0,31110992.0,622219.84,3000.0

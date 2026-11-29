@@ -1,0 +1,6 @@
+﻿parameter,category,use,transient,distribution,Year 1 status,nominal Year 1,nominal Year 40,sigma,minimum,maximum
+PASSENGER_DEMAND_GROWTH,transport_modelling,scenarios,True,triangular,Fixed starting value,0.0,0.2,,-0.2,0.5
+BIKE_ASC_SHIFT,transport_modelling,scenarios,True,triangular,Fixed starting value,0.0,0.2,,-0.5,1.0
+EBIKE_SHARE,transport_modelling,scenarios,True,triangular,Fixed starting value,0.3,0.6,,0.4,0.8
+OPEX_MULTIPLIER,post_modelling,scenarios,False,uniform,Sampled from Year 1,1.0,1.0,,0.5,1.5
+CAPEX_MULTIPLIER,post_modelling,scenarios,False,triangular,Sampled from Year 1,1.0,1.0,,0.8,1.2

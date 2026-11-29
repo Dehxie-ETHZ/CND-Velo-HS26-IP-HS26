@@ -1,0 +1,5 @@
+﻿indicator,value,unit,definition
+pt_share,0.38613121165050135,%,Common-distance-weighted PT share for reporting-area modeled trips at or above MIN_STRATEGIC_PKM_DISTANCE.
+bike_share_trips,0.16256926035756117,%,"Share of reporting-area modeled peak person-trips, including short trips."
+walk_share_trips,0.34356806801593437,%,"Share of reporting-area modeled peak person-trips, including short trips."
+pt_journey_time_min,27.09357799128064,min/trip,In-vehicle + waiting + access + egress + transfer-walking time per reporting-area modeled PT passenger. Excludes crowding and supplementary passengers; passenger composition can change across plans.

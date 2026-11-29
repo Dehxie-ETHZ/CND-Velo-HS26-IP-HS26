@@ -1,0 +1,6 @@
+﻿Enabled,Intervention,Scope,travel_time_reduction_pct,speed_increase_pct
+True,Minor Underpass 1 (24301014 ↔ 24301005),zone_id: 24301014 → zone_id: 24301005,15.0,10.0
+True,Minor Underpass 2 (24301005 ↔ 24301018),zone_id: 24301005 → zone_id: 24301018,15.0,10.0
+True,Minor Underpass 3 (24301018 ↔ 24301016),zone_id: 24301018 → zone_id: 24301016,15.0,10.0
+True,Minor Underpass 4 (24701010 ↔ 24701016),zone_id: 24701010 → zone_id: 24701016,15.0,10.0
+True,Minor Underpass 5 (24701017 ↔ 24701020),zone_id: 24701017 → zone_id: 24701020,15.0,10.0

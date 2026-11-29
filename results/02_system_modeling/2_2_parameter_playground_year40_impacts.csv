@@ -1,0 +1,5 @@
+﻿Indicator,Nominal,Selected,Absolute change,Relative change (%),Unit
+Average travel time,13.703483832183142,13.703483832183142,0.0,0.0,min/trip
+Passenger road delay,6966.087839329425,6966.087839329425,0.0,0.0,person-hours/peak hour
+Tailpipe CO2,36.13357008047013,36.13357008047013,0.0,0.0,tonnes/peak hour
+Passenger demand,378733.5547224171,378733.5547224171,0.0,0.0,trips/peak hour

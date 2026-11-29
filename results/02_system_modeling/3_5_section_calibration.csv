@@ -1,0 +1,12 @@
+﻿,Calibration
+Modeled passengers/day,67874.25197385707
+Observed passengers/day,120000
+Suggested supplementary passengers/day,52125.74802614293
+Configured supplementary passengers/day,53108.0495332632
+Modeled + configured supplementary/day,120982.30150712027
+Suggested comfort capacity/peak hour,11352.0
+Road relative gap,0.01653800384875583
+Iterations,20
+OD cutoff (vehicles/hour),0.0
+Termination,converged
+Reference settings and convergence satisfied,True

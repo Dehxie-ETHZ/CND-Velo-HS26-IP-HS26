@@ -1,0 +1,44 @@
+﻿diagnostic,value
+algorithm,method of successive averages (MSA) with BPR link times
+runtime_s,17.31219254201278
+iterations,16
+max_iterations,64
+min_iterations,8
+total_delay_hours,257266.56383530574
+total_vkt,1029977.622168015
+total_vht,277438.5614040309
+avg_speed_kph,3.712453009255874
+relative_l1_threshold,0.1
+final_relative_l1_change,0.024376376525023332
+stopping_rule_met,True
+od_threshold_veh_h,0.0
+requested_total_vehicles,133315.6418477624
+intrazonal_not_assigned_vehicles,1361.117374254648
+requested_interzonal_vehicles,131954.52447350774
+retained_above_cutoff_vehicles,131954.52447350774
+retained_od_pairs,193042
+omitted_below_cutoff_vehicles,0.0
+served_vehicles,131954.52447350777
+unserved_vehicles,0.0
+unserved_od_pairs,0
+served_share_of_retained,1.0000000000000002
+retained_trips,131954.52447350774
+max_vc,9.013445236032032
+mean_vc,0.370122945531503
+stopping_rule,road_relative_gap
+road_gap_threshold,0.02
+check_every,4
+final_road_relative_gap_feasible_averaged_od,0.018070286083355085
+convergence_check_history,"[{'iteration': 8, 'road_relative_gap_feasible_averaged_od': 0.03016404756388794, 'averaged_assigned_feasible_vehicles': 131954.52447350774}, {'iteration': 12, 'road_relative_gap_feasible_averaged_od': 0.02007536287322011, 'averaged_assigned_feasible_vehicles': 131954.52447350774}, {'iteration': 16, 'road_relative_gap_feasible_averaged_od': 0.018070286083355085, 'averaged_assigned_feasible_vehicles': 131954.52447350774}]"
+termination_reason,converged
+unserved_share_of_routing_demand,0.0
+stage,0
+modal_feedback,False
+drive_occupancy,1.14
+passthrough_fraction,0.05
+drive_vehicle_trips,85665.50537570188
+npvm_background_trips,17152.521390399997
+external_endpoint_background_trips,30497.615081660515
+assignment_vehicle_trips,133315.6418477624
+demand_component_scope,retained corridor OD before assignment cutoff
+mode_choice_cache_key,"[0, 1.0, 0.0, 0.0, 0.3, 'abd5db9c520276a40bc85edaadb206f96f0a09844ca6eb0e85a5c31d4f10e4a1']"

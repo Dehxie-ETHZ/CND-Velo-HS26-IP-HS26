@@ -1,0 +1,4 @@
+﻿,Section reference time,Section modeled passengers,Section supplementary passengers,Section combined passengers,Section comfort capacity,Section load/capacity,Section crowding multiplier,Section crowding penalty,PT waiting,PT access,PT egress,PT transfer walking
+Baseline (Do Nothing) — Baseline throughout the 40-year horizon,,,,,,,,,4.107948301692092,4.840160601681141,4.609048044424032,1.0569387467175348
+Static 1 (Partial Build) — Stations only from Year 1,,,,,,,,,4.107948301692092,4.840160601681141,4.609048044424032,1.0569387467175348
+Static 2 (Full Build) — Stations + tunnel from Year 1,,,,,,,,,4.107948301692092,4.840160601681141,4.609048044424032,1.0569387467175348
