@@ -2,6 +2,9 @@
 negative_npv,staged1,none,,
 negative_npv,static2,none,,
 negative_npv,flexible,none,,
-requirement_1,staged1,none,,
-requirement_1,static2,none,,
-requirement_1,flexible,none,,
+requirement_1,staged1,Plan PRIM box,0.8125,0.975
+requirement_1,static2,Plan PRIM box,0.8125,0.975
+requirement_1,flexible,Plan PRIM box,0.7777777777777778,0.9767441860465116
+requirement_2,staged1,Plan PRIM box,0.7738095238095238,0.9154929577464789
+requirement_2,static2,Plan PRIM box,0.7738095238095238,0.9154929577464789
+requirement_2,flexible,Plan PRIM box,0.7738095238095238,0.9154929577464789

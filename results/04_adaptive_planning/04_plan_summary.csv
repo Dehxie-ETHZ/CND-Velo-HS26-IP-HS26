@@ -1,0 +1,7 @@
+﻿plan,final_pt_share,pct_acceptable_years,years_in_failure,total_cost,total_construction_co2_tonnes
+baseline,0.4,75.638,9.745,0.0,0.0
+static1,0.398,79.65,8.14,43416364.354,2500.0
+static2,0.398,80.212,7.915,47522508.074,3000.0
+staged1,0.398,80.2,7.92,45853178.016,3000.0
+staged2,0.398,80.212,7.915,41867701.198,3000.0
+adaptive,0.398,79.712,8.115,45450862.529,2873.333

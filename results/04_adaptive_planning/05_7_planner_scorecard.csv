@@ -1,0 +1,8 @@
+﻿,years_compared,final_state,infrastructure_expenditure_PV_MCHF,construction_CO2_tonnes,years_in_failure,acceptable_years_percent,final_bike_share_trips,final_congestion_delay_hours,final_operating_co2_tonnes,additional_PV_expenditure_vs_lowest_spending_benchmark_MCHF
+PLANNER PLAN,1,Stage 0 – Baseline Network,0.35471987979475034,0.0,0,100.0,0.16256926035756117,6827647.98781718,267463.1090296165,0.355
+baseline,1,Stage 0 – Baseline Network,0.0,0.0,0,100.0,0.16256926035756117,6827647.98781718,267463.1090296165,0.0
+static1,1,Stage 1 – Bike Highway Roll-out + 3 Major Underpasses,25.378477561461636,2500.0,0,100.0,0.1687595759995706,6767346.856307594,265660.86546708364,25.378
+static2,1,Both stages - Tunnel and Hubs,27.778671078236304,3000.0,0,100.0,0.17025674279489394,6762965.249828226,264963.5699704958,27.779
+staged1,1,Stage 1 – Bike Highway Roll-out + 3 Major Underpasses,25.378477561461636,2500.0,0,100.0,0.1687595759995706,6767346.856307594,265660.86546708364,25.378
+staged2,1,Stage 0 – Baseline Network,0.0,625.0,0,100.0,0.16256926035756117,6827647.98781718,267463.1090296165,0.0
+adaptive,1,Stage 1 – Bike Highway Roll-out + 3 Major Underpasses,25.733197441256387,2500.0,0,100.0,0.1687595759995706,6767346.856307594,265660.86546708364,25.733

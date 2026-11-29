@@ -1,6 +1,6 @@
 ﻿indicator,favourable_direction,sample_minimum,sample_maximum
-NPV_MCHF,higher,0.0,892.9382474601152
-pct_acceptable_years,higher,100.0,100.0
-delta_final_pt_share_pp,higher,-0.4222507477019133,0.0
-avoided_co2_tonnes,higher,0.0,60943.514657792635
+NPV_MCHF,higher,0.0,868.127872778161
+failure_years,lower,0.0,27.0
+final_bike_share_trips,higher,0.1245846774293113,0.3149778129802734
+avoided_co2_tonnes,higher,0.0,68084.1083562104
 additional_expenditure_MCHF,lower,0.0,59.03128489931057

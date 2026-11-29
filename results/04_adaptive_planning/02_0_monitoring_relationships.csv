@@ -1,0 +1,43 @@
+﻿comparison,monitoring_indicator,outcome,monitoring_unit,outcome_unit,n,r_squared,slope,spearman_r,outcome_range
+baseline,bike_trips,bike_share_trips,person-trips/peak hour,%,100,0.7174,2.780e-04,0.8506,7.5063
+baseline,bike_trips,congestion_delay_hours,person-trips/peak hour,person-hours/year,100,0.164,6.332e+01,0.3817,3594904.0373
+baseline,bike_share,bike_share_trips,%,%,100,0.9584,2.345e+00,0.9756,7.5063
+baseline,bike_share,congestion_delay_hours,%,person-hours/year,100,0.0117,-1.236e+05,-0.0883,3594904.0373
+baseline,bike_share_trips,bike_share_trips,%,%,100,0.9995,1.399e+00,0.9999,7.5063
+baseline,bike_share_trips,congestion_delay_hours,%,person-hours/year,100,0.0197,-9.365e+04,-0.1259,3594904.0373
+baseline,car_share_trips,bike_share_trips,%,%,100,0.8215,-4.206e+00,-0.9068,7.5063
+baseline,car_share_trips,congestion_delay_hours,%,person-hours/year,100,0.0749,-6.051e+05,-0.2602,3594904.0373
+baseline,car_trips,bike_share_trips,person-trips/peak hour,%,100,0.0396,-9.792e-05,-0.1902,7.5063
+baseline,car_trips,congestion_delay_hours,person-trips/peak hour,person-hours/year,100,0.9927,2.337e+02,0.9956,3594904.0373
+baseline,co2_tonnes,bike_share_trips,tonnes/year,%,100,0.0044,-1.450e-05,-0.0634,7.5063
+baseline,co2_tonnes,congestion_delay_hours,tonnes/year,person-hours/year,100,0.9914,1.038e+02,0.9965,3594904.0373
+baseline,congestion_delay_hours,bike_share_trips,person-hours/year,%,100,0.0148,-3.449e-07,-0.1116,7.5063
+baseline,congestion_delay_hours,congestion_delay_hours,person-hours/year,person-hours/year,100,0.9994,1.349e+00,0.9996,3594904.0373
+stage1_change,bike_trips,bike_share_trips,person-trips/peak hour,percentage points,100,0.6462,3.939e-06,0.8091,0.1182
+stage1_change,bike_trips,congestion_delay_hours,person-trips/peak hour,person-hours/year,100,0.4167,-1.383e+00,-0.613,47295.7441
+stage1_change,bike_share,bike_share_trips,%,percentage points,100,0.734,3.064e-02,0.8618,0.1182
+stage1_change,bike_share,congestion_delay_hours,%,person-hours/year,100,0.0423,-3.218e+03,-0.1974,47295.7441
+stage1_change,bike_share_trips,bike_share_trips,%,percentage points,100,0.8772,1.957e-02,0.9451,0.1182
+stage1_change,bike_share_trips,congestion_delay_hours,%,person-hours/year,100,0.022,-1.356e+03,-0.1392,47295.7441
+stage1_change,car_share_trips,bike_share_trips,%,percentage points,100,0.6879,-5.747e-02,-0.8344,0.1182
+stage1_change,car_share_trips,congestion_delay_hours,%,person-hours/year,100,0.2996,1.658e+04,0.5166,47295.7441
+stage1_change,car_trips,bike_share_trips,person-trips/peak hour,percentage points,100,0.0262,-1.190e-06,-0.1566,0.1182
+stage1_change,car_trips,congestion_delay_hours,person-trips/peak hour,person-hours/year,100,0.8634,-2.986e+00,-0.9279,47295.7441
+stage1_change,co2_tonnes,bike_share_trips,tonnes/year,percentage points,100,0.001,-1.014e-07,-0.0357,0.1182
+stage1_change,co2_tonnes,congestion_delay_hours,tonnes/year,person-hours/year,100,0.93,-1.378e+00,-0.9659,47295.7441
+stage1_change,congestion_delay_hours,bike_share_trips,person-hours/year,percentage points,100,0.0061,-3.308e-09,-0.0782,0.1182
+stage1_change,congestion_delay_hours,congestion_delay_hours,person-hours/year,person-hours/year,100,0.8953,-1.750e-02,-0.9519,47295.7441
+stage2_change,bike_trips,bike_share_trips,person-trips/peak hour,percentage points,100,0.1427,-2.844e-08,-0.3179,0.0025
+stage2_change,bike_trips,congestion_delay_hours,person-trips/peak hour,person-hours/year,100,0.0078,3.373e-02,0.2033,11716.4156
+stage2_change,bike_share,bike_share_trips,%,percentage points,100,0.1756,-2.302e-04,-0.4379,0.0025
+stage2_change,bike_share,congestion_delay_hours,%,person-hours/year,100,0.2197,1.308e+03,0.5585,11716.4156
+stage2_change,bike_share_trips,bike_share_trips,%,percentage points,100,0.1005,-1.018e-04,-0.313,0.0025
+stage2_change,bike_share_trips,congestion_delay_hours,%,person-hours/year,100,0.2461,8.091e+02,0.5863,11716.4156
+stage2_change,car_share_trips,bike_share_trips,%,percentage points,100,0.1831,4.554e-04,0.3895,0.0025
+stage2_change,car_share_trips,congestion_delay_hours,%,person-hours/year,100,0.0351,-1.012e+03,-0.3046,11716.4156
+stage2_change,car_trips,bike_share_trips,person-trips/peak hour,percentage points,100,0.0276,-1.875e-08,-0.0078,0.0025
+stage2_change,car_trips,congestion_delay_hours,person-trips/peak hour,person-hours/year,100,0.5556,-4.276e-01,-0.7029,11716.4156
+stage2_change,co2_tonnes,bike_share_trips,tonnes/year,percentage points,100,0.0413,-1.020e-08,-0.04,0.0025
+stage2_change,co2_tonnes,congestion_delay_hours,tonnes/year,person-hours/year,100,0.4783,-1.763e-01,-0.6247,11716.4156
+stage2_change,congestion_delay_hours,bike_share_trips,person-hours/year,percentage points,100,0.0255,-1.037e-10,-0.025,0.0025
+stage2_change,congestion_delay_hours,congestion_delay_hours,person-hours/year,person-hours/year,100,0.4986,-2.330e-03,-0.6584,11716.4156

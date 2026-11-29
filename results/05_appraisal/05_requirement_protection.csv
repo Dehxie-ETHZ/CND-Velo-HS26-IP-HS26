@@ -1,7 +1,13 @@
 ﻿plan,requirement,scenarios_meeting_requirement_percent,mean_failure_years
-baseline,"pt_share > 0.35, Years 20–40",100.0,0.0
-static1,"pt_share > 0.35, Years 20–40",100.0,0.0
-static2,"pt_share > 0.35, Years 20–40",100.0,0.0
-staged1,"pt_share > 0.35, Years 20–40",100.0,0.0
-staged2,"pt_share > 0.35, Years 20–40",100.0,0.0
-flexible,"pt_share > 0.35, Years 20–40",100.0,0.0
+baseline,"bike_share_trips > 0.18, Years 20–40",66.0,6.01
+static1,"bike_share_trips > 0.18, Years 20–40",78.5,4.315
+static2,"bike_share_trips > 0.18, Years 20–40",80.0,4.1
+staged1,"bike_share_trips > 0.18, Years 20–40",80.0,4.1
+staged2,"bike_share_trips > 0.18, Years 20–40",80.0,4.1
+flexible,"bike_share_trips > 0.18, Years 20–40",78.5,4.315
+baseline,"congestion_delay_hours < 8.2e+06, Years 10–40",61.5,5.71
+static1,"congestion_delay_hours < 8.2e+06, Years 10–40",64.5,5.165
+static2,"congestion_delay_hours < 8.2e+06, Years 10–40",64.5,5.135
+staged1,"congestion_delay_hours < 8.2e+06, Years 10–40",64.5,5.14
+staged2,"congestion_delay_hours < 8.2e+06, Years 10–40",64.5,5.135
+flexible,"congestion_delay_hours < 8.2e+06, Years 10–40",64.5,5.14

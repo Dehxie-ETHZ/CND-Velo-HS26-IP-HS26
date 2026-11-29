@@ -1,0 +1,5 @@
+﻿transition,scenarios_with_window,with_window_percent,reachable_window_percent,mean_restorable_years,median_last_restoration_decision
+Stage 0 – Baseline Network → Stage 1 – Bike Highway Roll-out + 3 Major Underpasses,72,36.0,36.0,1.6,24.5
+Stage 0 – Baseline Network → Stage 2 – 5 Additional Minor Underpasses,1,0.5,0.5,0.0,36.0
+Stage 1 – Bike Highway Roll-out + 3 Major Underpasses → Both stages - Tunnel and Hubs,10,5.0,5.0,0.22,25.5
+Stage 2 – 5 Additional Minor Underpasses → Both stages - Tunnel and Hubs,75,37.5,37.5,1.85,24.0

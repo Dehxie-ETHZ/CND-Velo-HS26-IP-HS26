@@ -1,0 +1,601 @@
+﻿scenario,monitoring_indicator,monitoring_value,configuration,outcome,outcome_value
+1,bike_trips,60681.23060791413,Baseline,bike_share_trips,19.427877753456826
+2,bike_trips,60483.178226459044,Baseline,bike_share_trips,18.386185547941572
+3,bike_trips,58152.15236299549,Baseline,bike_share_trips,18.743281969064537
+4,bike_trips,53254.09336024922,Baseline,bike_share_trips,16.203762425434167
+5,bike_trips,56411.06385931199,Baseline,bike_share_trips,17.108792431346494
+6,bike_trips,54909.45819844605,Baseline,bike_share_trips,18.157197185888307
+7,bike_trips,51039.041415426145,Baseline,bike_share_trips,17.07330276172395
+8,bike_trips,61104.82966616044,Baseline,bike_share_trips,17.697772324505657
+9,bike_trips,55336.85850422417,Baseline,bike_share_trips,18.008484921072178
+10,bike_trips,51967.00494372061,Baseline,bike_share_trips,17.126215644179794
+11,bike_trips,52392.17145714276,Baseline,bike_share_trips,15.618875186492073
+12,bike_trips,59667.12273722054,Baseline,bike_share_trips,18.24753779716925
+13,bike_trips,60603.02933499737,Baseline,bike_share_trips,19.196206140765177
+14,bike_trips,66808.44465831581,Baseline,bike_share_trips,19.46992204876065
+15,bike_trips,65405.286048457725,Baseline,bike_share_trips,19.710698219193315
+16,bike_trips,61024.56163741941,Baseline,bike_share_trips,19.884265621406627
+17,bike_trips,52654.34544644459,Baseline,bike_share_trips,17.754177532094904
+18,bike_trips,60223.46094822289,Baseline,bike_share_trips,18.51064261981384
+19,bike_trips,65577.40620549355,Baseline,bike_share_trips,20.297470808867907
+20,bike_trips,57233.76963444921,Baseline,bike_share_trips,16.28401924051283
+21,bike_trips,58869.43557098901,Baseline,bike_share_trips,18.360579592654418
+22,bike_trips,59653.935641730575,Baseline,bike_share_trips,19.138553996472925
+23,bike_trips,60649.53208062603,Baseline,bike_share_trips,17.68972594257947
+24,bike_trips,59371.10498035454,Baseline,bike_share_trips,18.174270447382842
+25,bike_trips,60766.791798269194,Baseline,bike_share_trips,17.487593023982946
+26,bike_trips,51235.326135783136,Baseline,bike_share_trips,17.299417621361467
+27,bike_trips,62796.47438514611,Baseline,bike_share_trips,18.958634346512994
+28,bike_trips,61837.46480711475,Baseline,bike_share_trips,18.963869395681634
+29,bike_trips,63316.36241159241,Baseline,bike_share_trips,21.487881626472436
+30,bike_trips,61356.05134795811,Baseline,bike_share_trips,19.90738691264749
+31,bike_trips,67882.44407115832,Baseline,bike_share_trips,22.315276398907425
+32,bike_trips,49493.31545242891,Baseline,bike_share_trips,16.80857536632827
+33,bike_trips,58974.93571460622,Baseline,bike_share_trips,20.01446915863432
+34,bike_trips,62323.9882141265,Baseline,bike_share_trips,19.260397417701682
+35,bike_trips,72552.04644387624,Baseline,bike_share_trips,22.09005487493443
+36,bike_trips,55906.15667609096,Baseline,bike_share_trips,17.494128020008624
+37,bike_trips,59845.170618651675,Baseline,bike_share_trips,16.60921574681274
+38,bike_trips,55702.15013669133,Baseline,bike_share_trips,18.33209159462688
+39,bike_trips,61316.04712858794,Baseline,bike_share_trips,20.060219195730948
+40,bike_trips,66652.4332093785,Baseline,bike_share_trips,20.730885175181623
+41,bike_trips,50119.876744563604,Baseline,bike_share_trips,15.38107817073634
+42,bike_trips,58563.030323662155,Baseline,bike_share_trips,18.394336198369217
+43,bike_trips,51153.45358001732,Baseline,bike_share_trips,15.02136639546816
+44,bike_trips,57722.69123973871,Baseline,bike_share_trips,16.585564540201933
+45,bike_trips,64026.887131553376,Baseline,bike_share_trips,19.188260223286946
+46,bike_trips,62747.61715599434,Baseline,bike_share_trips,19.573499409255724
+47,bike_trips,67570.05722286196,Baseline,bike_share_trips,20.522461689250036
+48,bike_trips,60149.147662845084,Baseline,bike_share_trips,18.20967507236099
+49,bike_trips,62326.79940256455,Baseline,bike_share_trips,18.224649510778242
+50,bike_trips,68177.3325710635,Baseline,bike_share_trips,21.591869422569406
+51,bike_trips,50517.18097193809,Baseline,bike_share_trips,16.021116019265808
+52,bike_trips,63992.84691424674,Baseline,bike_share_trips,19.374153096257317
+53,bike_trips,59440.246351336646,Baseline,bike_share_trips,18.66265207605792
+54,bike_trips,56871.55211680761,Baseline,bike_share_trips,17.324854862418917
+55,bike_trips,56542.933964143165,Baseline,bike_share_trips,17.121407826174824
+56,bike_trips,63349.28204809563,Baseline,bike_share_trips,17.678567988855693
+57,bike_trips,52104.966542208866,Baseline,bike_share_trips,15.28076154895528
+58,bike_trips,70350.35953044253,Baseline,bike_share_trips,21.97220463301159
+59,bike_trips,66782.45593472819,Baseline,bike_share_trips,21.055720991476573
+60,bike_trips,54196.2569320679,Baseline,bike_share_trips,16.00163682327205
+61,bike_trips,62847.735915340505,Baseline,bike_share_trips,19.00094501344864
+62,bike_trips,58807.055375608456,Baseline,bike_share_trips,16.45531636039076
+63,bike_trips,62935.24958977136,Baseline,bike_share_trips,21.247566225585842
+64,bike_trips,59069.73450929545,Baseline,bike_share_trips,17.707024471472867
+65,bike_trips,68655.69918347437,Baseline,bike_share_trips,20.73133809341728
+66,bike_trips,60070.50151898495,Baseline,bike_share_trips,20.805891245952502
+67,bike_trips,55434.12875454715,Baseline,bike_share_trips,18.07237199373428
+68,bike_trips,58242.03777040273,Baseline,bike_share_trips,18.08492205510239
+69,bike_trips,55654.46752049889,Baseline,bike_share_trips,17.26172308635821
+70,bike_trips,59117.903661232085,Baseline,bike_share_trips,19.256615644917815
+71,bike_trips,59835.258856807974,Baseline,bike_share_trips,17.079923594779178
+72,bike_trips,50816.70624449005,Baseline,bike_share_trips,15.989334596805058
+73,bike_trips,53012.95608314774,Baseline,bike_share_trips,16.43699536153159
+74,bike_trips,61593.42786653986,Baseline,bike_share_trips,18.582790877377146
+75,bike_trips,59994.08585143638,Baseline,bike_share_trips,18.732569603928482
+76,bike_trips,52924.0018905236,Baseline,bike_share_trips,17.74675768745812
+77,bike_trips,61752.177273647205,Baseline,bike_share_trips,18.958118221889002
+78,bike_trips,58054.26548112772,Baseline,bike_share_trips,17.2778922841876
+79,bike_trips,69184.14814680633,Baseline,bike_share_trips,20.098387396453703
+80,bike_trips,51959.85603170551,Baseline,bike_share_trips,14.809004997027827
+81,bike_trips,67023.1560775468,Baseline,bike_share_trips,20.601946172243174
+82,bike_trips,56169.48788785915,Baseline,bike_share_trips,16.032325533949155
+83,bike_trips,66264.02129552308,Baseline,bike_share_trips,22.001553171593653
+84,bike_trips,58932.00848880205,Baseline,bike_share_trips,19.285061653460026
+85,bike_trips,71463.59019497219,Baseline,bike_share_trips,21.20396249794648
+86,bike_trips,63659.1720043007,Baseline,bike_share_trips,20.222129638068992
+87,bike_trips,55149.76475414079,Baseline,bike_share_trips,15.948490473028542
+88,bike_trips,70208.71059204833,Baseline,bike_share_trips,20.20424203580471
+89,bike_trips,55667.13747841368,Baseline,bike_share_trips,17.524325757804117
+90,bike_trips,56404.24792703599,Baseline,bike_share_trips,15.664714000940913
+91,bike_trips,58874.12038657881,Baseline,bike_share_trips,17.329779497597166
+92,bike_trips,50976.313756363954,Baseline,bike_share_trips,16.343058979286333
+93,bike_trips,54156.772590701396,Baseline,bike_share_trips,17.20345847423975
+94,bike_trips,55117.13628094453,Baseline,bike_share_trips,15.73526853774497
+95,bike_trips,56596.81717914564,Baseline,bike_share_trips,17.677659770319163
+96,bike_trips,67163.10607071735,Baseline,bike_share_trips,19.753253577304225
+97,bike_trips,58328.988948043676,Baseline,bike_share_trips,17.94502246920305
+98,bike_trips,51056.51685620977,Baseline,bike_share_trips,16.55497195640908
+99,bike_trips,62450.790289179145,Baseline,bike_share_trips,17.74795482843851
+100,bike_trips,61261.66090082413,Baseline,bike_share_trips,18.807443422822146
+1,bike_trips,60681.23060791413,Stage 1,bike_share_trips,20.06365332046822
+2,bike_trips,60483.178226459044,Stage 1,bike_share_trips,19.01041762200141
+3,bike_trips,58152.15236299549,Stage 1,bike_share_trips,19.364911999813742
+4,bike_trips,53254.09336024922,Stage 1,bike_share_trips,16.807451891470116
+5,bike_trips,56411.06385931199,Stage 1,bike_share_trips,17.714381398083113
+6,bike_trips,54909.45819844605,Stage 1,bike_share_trips,18.792826173088333
+7,bike_trips,51039.041415426145,Stage 1,bike_share_trips,17.675482642207683
+8,bike_trips,61104.82966616044,Stage 1,bike_share_trips,18.295397663437786
+9,bike_trips,55336.85850422417,Stage 1,bike_share_trips,18.632865494690282
+10,bike_trips,51967.00494372061,Stage 1,bike_share_trips,17.734019061785045
+11,bike_trips,52392.17145714276,Stage 1,bike_share_trips,16.18859586968637
+12,bike_trips,59667.12273722054,Stage 1,bike_share_trips,18.877510929486508
+13,bike_trips,60603.02933499737,Stage 1,bike_share_trips,19.821417260527014
+14,bike_trips,66808.44465831581,Stage 1,bike_share_trips,20.115865315712146
+15,bike_trips,65405.286048457725,Stage 1,bike_share_trips,20.349459014017917
+16,bike_trips,61024.56163741941,Stage 1,bike_share_trips,20.52275474768824
+17,bike_trips,52654.34544644459,Stage 1,bike_share_trips,18.369486858705173
+18,bike_trips,60223.46094822289,Stage 1,bike_share_trips,19.148714534626237
+19,bike_trips,65577.40620549355,Stage 1,bike_share_trips,20.95286380834618
+20,bike_trips,57233.76963444921,Stage 1,bike_share_trips,16.874783853110845
+21,bike_trips,58869.43557098901,Stage 1,bike_share_trips,18.97137656113838
+22,bike_trips,59653.935641730575,Stage 1,bike_share_trips,19.771130380146055
+23,bike_trips,60649.53208062603,Stage 1,bike_share_trips,18.296981011248604
+24,bike_trips,59371.10498035454,Stage 1,bike_share_trips,18.781506741983076
+25,bike_trips,60766.791798269194,Stage 1,bike_share_trips,18.096703613197185
+26,bike_trips,51235.326135783136,Stage 1,bike_share_trips,17.915114524022005
+27,bike_trips,62796.47438514611,Stage 1,bike_share_trips,19.58376085351976
+28,bike_trips,61837.46480711475,Stage 1,bike_share_trips,19.590610323754223
+29,bike_trips,63316.36241159241,Stage 1,bike_share_trips,22.140094132802545
+30,bike_trips,61356.05134795811,Stage 1,bike_share_trips,20.557369425403696
+31,bike_trips,67882.44407115832,Stage 1,bike_share_trips,22.978632939569806
+32,bike_trips,49493.31545242891,Stage 1,bike_share_trips,17.39790821738667
+33,bike_trips,58974.93571460622,Stage 1,bike_share_trips,20.656543084424126
+34,bike_trips,62323.9882141265,Stage 1,bike_share_trips,19.890573762707007
+35,bike_trips,72552.04644387624,Stage 1,bike_share_trips,22.765713038042783
+36,bike_trips,55906.15667609096,Stage 1,bike_share_trips,18.087272874443066
+37,bike_trips,59845.170618651675,Stage 1,bike_share_trips,17.203870069426436
+38,bike_trips,55702.15013669133,Stage 1,bike_share_trips,18.95345025454652
+39,bike_trips,61316.04712858794,Stage 1,bike_share_trips,20.698056284371198
+40,bike_trips,66652.4332093785,Stage 1,bike_share_trips,21.39171683211801
+41,bike_trips,50119.876744563604,Stage 1,bike_share_trips,15.948971749787862
+42,bike_trips,58563.030323662155,Stage 1,bike_share_trips,19.004884858341054
+43,bike_trips,51153.45358001732,Stage 1,bike_share_trips,15.588131481907205
+44,bike_trips,57722.69123973871,Stage 1,bike_share_trips,17.195979302572617
+45,bike_trips,64026.887131553376,Stage 1,bike_share_trips,19.83528763941549
+46,bike_trips,62747.61715599434,Stage 1,bike_share_trips,20.217855811882167
+47,bike_trips,67570.05722286196,Stage 1,bike_share_trips,21.165300933019815
+48,bike_trips,60149.147662845084,Stage 1,bike_share_trips,18.83350692251758
+49,bike_trips,62326.79940256455,Stage 1,bike_share_trips,18.836079088650504
+50,bike_trips,68177.3325710635,Stage 1,bike_share_trips,22.251659857470838
+51,bike_trips,50517.18097193809,Stage 1,bike_share_trips,16.606899641620675
+52,bike_trips,63992.84691424674,Stage 1,bike_share_trips,19.99983915697587
+53,bike_trips,59440.246351336646,Stage 1,bike_share_trips,19.288823471347968
+54,bike_trips,56871.55211680761,Stage 1,bike_share_trips,17.94444130549118
+55,bike_trips,56542.933964143165,Stage 1,bike_share_trips,17.711323082110013
+56,bike_trips,63349.28204809563,Stage 1,bike_share_trips,18.303816241169677
+57,bike_trips,52104.966542208866,Stage 1,bike_share_trips,15.849509138986203
+58,bike_trips,70350.35953044253,Stage 1,bike_share_trips,22.636042153912797
+59,bike_trips,66782.45593472819,Stage 1,bike_share_trips,21.702415629842562
+60,bike_trips,54196.2569320679,Stage 1,bike_share_trips,16.58339026030517
+61,bike_trips,62847.735915340505,Stage 1,bike_share_trips,19.645381305754995
+62,bike_trips,58807.055375608456,Stage 1,bike_share_trips,17.044239855974844
+63,bike_trips,62935.24958977136,Stage 1,bike_share_trips,21.903269360088764
+64,bike_trips,59069.73450929545,Stage 1,bike_share_trips,18.33533060810437
+65,bike_trips,68655.69918347437,Stage 1,bike_share_trips,21.368117156955787
+66,bike_trips,60070.50151898495,Stage 1,bike_share_trips,21.469424619092
+67,bike_trips,55434.12875454715,Stage 1,bike_share_trips,18.691881142881307
+68,bike_trips,58242.03777040273,Stage 1,bike_share_trips,18.719390818355265
+69,bike_trips,55654.46752049889,Stage 1,bike_share_trips,17.86611611602996
+70,bike_trips,59117.903661232085,Stage 1,bike_share_trips,19.889228253412167
+71,bike_trips,59835.258856807974,Stage 1,bike_share_trips,17.679537184405053
+72,bike_trips,50816.70624449005,Stage 1,bike_share_trips,16.578073814547594
+73,bike_trips,53012.95608314774,Stage 1,bike_share_trips,17.025688399054253
+74,bike_trips,61593.42786653986,Stage 1,bike_share_trips,19.201870564672355
+75,bike_trips,59994.08585143638,Stage 1,bike_share_trips,19.368763196269832
+76,bike_trips,52924.0018905236,Stage 1,bike_share_trips,18.359019188671297
+77,bike_trips,61752.177273647205,Stage 1,bike_share_trips,19.60080827370123
+78,bike_trips,58054.26548112772,Stage 1,bike_share_trips,17.869501191184895
+79,bike_trips,69184.14814680633,Stage 1,bike_share_trips,20.76062625825117
+80,bike_trips,51959.85603170551,Stage 1,bike_share_trips,15.366488332068364
+81,bike_trips,67023.1560775468,Stage 1,bike_share_trips,21.25261357982369
+82,bike_trips,56169.48788785915,Stage 1,bike_share_trips,16.618303811163894
+83,bike_trips,66264.02129552308,Stage 1,bike_share_trips,22.653345547639994
+84,bike_trips,58932.00848880205,Stage 1,bike_share_trips,19.925125064941092
+85,bike_trips,71463.59019497219,Stage 1,bike_share_trips,21.855391676949484
+86,bike_trips,63659.1720043007,Stage 1,bike_share_trips,20.862835777265705
+87,bike_trips,55149.76475414079,Stage 1,bike_share_trips,16.52210583924079
+88,bike_trips,70208.71059204833,Stage 1,bike_share_trips,20.87315076817747
+89,bike_trips,55667.13747841368,Stage 1,bike_share_trips,18.135114261778284
+90,bike_trips,56404.24792703599,Stage 1,bike_share_trips,16.252548678995364
+91,bike_trips,58874.12038657881,Stage 1,bike_share_trips,17.94143201423779
+92,bike_trips,50976.313756363954,Stage 1,bike_share_trips,16.93797877061189
+93,bike_trips,54156.772590701396,Stage 1,bike_share_trips,17.812977285678066
+94,bike_trips,55117.13628094453,Stage 1,bike_share_trips,16.311377742027616
+95,bike_trips,56596.81717914564,Stage 1,bike_share_trips,18.300382832112003
+96,bike_trips,67163.10607071735,Stage 1,bike_share_trips,20.404993809173323
+97,bike_trips,58328.988948043676,Stage 1,bike_share_trips,18.571380464867307
+98,bike_trips,51056.51685620977,Stage 1,bike_share_trips,17.156542402564703
+99,bike_trips,62450.790289179145,Stage 1,bike_share_trips,18.36275856349983
+100,bike_trips,61261.66090082413,Stage 1,bike_share_trips,19.432823714782845
+1,bike_trips,60681.23060791413,Stage 2,bike_share_trips,19.428182874516132
+2,bike_trips,60483.178226459044,Stage 2,bike_share_trips,18.38669573322054
+3,bike_trips,58152.15236299549,Stage 2,bike_share_trips,18.74346098901855
+4,bike_trips,53254.09336024922,Stage 2,bike_share_trips,16.204783924412354
+5,bike_trips,56411.06385931199,Stage 2,bike_share_trips,17.109374927754004
+6,bike_trips,54909.45819844605,Stage 2,bike_share_trips,18.158769027572685
+7,bike_trips,51039.041415426145,Stage 2,bike_share_trips,17.07478332445958
+8,bike_trips,61104.82966616044,Stage 2,bike_share_trips,17.698287777299935
+9,bike_trips,55336.85850422417,Stage 2,bike_share_trips,18.009329950979094
+10,bike_trips,51967.00494372061,Stage 2,bike_share_trips,17.127562326892544
+11,bike_trips,52392.17145714276,Stage 2,bike_share_trips,15.61928568080945
+12,bike_trips,59667.12273722054,Stage 2,bike_share_trips,18.248214655579826
+13,bike_trips,60603.02933499737,Stage 2,bike_share_trips,19.19634440417935
+14,bike_trips,66808.44465831581,Stage 2,bike_share_trips,19.470790455312127
+15,bike_trips,65405.286048457725,Stage 2,bike_share_trips,19.711158518458507
+16,bike_trips,61024.56163741941,Stage 2,bike_share_trips,19.88432313859519
+17,bike_trips,52654.34544644459,Stage 2,bike_share_trips,17.75569963754954
+18,bike_trips,60223.46094822289,Stage 2,bike_share_trips,18.511408592042354
+19,bike_trips,65577.40620549355,Stage 2,bike_share_trips,20.297995743827745
+20,bike_trips,57233.76963444921,Stage 2,bike_share_trips,16.284434236729933
+21,bike_trips,58869.43557098901,Stage 2,bike_share_trips,18.360756214763313
+22,bike_trips,59653.935641730575,Stage 2,bike_share_trips,19.13890741424023
+23,bike_trips,60649.53208062603,Stage 2,bike_share_trips,17.690166751874212
+24,bike_trips,59371.10498035454,Stage 2,bike_share_trips,18.174516967004028
+25,bike_trips,60766.791798269194,Stage 2,bike_share_trips,17.48816853208051
+26,bike_trips,51235.326135783136,Stage 2,bike_share_trips,17.30148427801
+27,bike_trips,62796.47438514611,Stage 2,bike_share_trips,18.95904010013677
+28,bike_trips,61837.46480711475,Stage 2,bike_share_trips,18.964255960918685
+29,bike_trips,63316.36241159241,Stage 2,bike_share_trips,21.48755857672197
+30,bike_trips,61356.05134795811,Stage 2,bike_share_trips,19.907908525287166
+31,bike_trips,67882.44407115832,Stage 2,bike_share_trips,22.315253793593797
+32,bike_trips,49493.31545242891,Stage 2,bike_share_trips,16.810154100364233
+33,bike_trips,58974.93571460622,Stage 2,bike_share_trips,20.014885260734715
+34,bike_trips,62323.9882141265,Stage 2,bike_share_trips,19.260743039705645
+35,bike_trips,72552.04644387624,Stage 2,bike_share_trips,22.090663964298397
+36,bike_trips,55906.15667609096,Stage 2,bike_share_trips,17.494174258052855
+37,bike_trips,59845.170618651675,Stage 2,bike_share_trips,16.609951254492223
+38,bike_trips,55702.15013669133,Stage 2,bike_share_trips,18.332687184099726
+39,bike_trips,61316.04712858794,Stage 2,bike_share_trips,20.060115899523037
+40,bike_trips,66652.4332093785,Stage 2,bike_share_trips,20.7313883782793
+41,bike_trips,50119.876744563604,Stage 2,bike_share_trips,15.381651482231643
+42,bike_trips,58563.030323662155,Stage 2,bike_share_trips,18.394455914977524
+43,bike_trips,51153.45358001732,Stage 2,bike_share_trips,15.021929886888524
+44,bike_trips,57722.69123973871,Stage 2,bike_share_trips,16.58606671728022
+45,bike_trips,64026.887131553376,Stage 2,bike_share_trips,19.18886485453952
+46,bike_trips,62747.61715599434,Stage 2,bike_share_trips,19.574024565258533
+47,bike_trips,67570.05722286196,Stage 2,bike_share_trips,20.522840674437454
+48,bike_trips,60149.147662845084,Stage 2,bike_share_trips,18.21022402330692
+49,bike_trips,62326.79940256455,Stage 2,bike_share_trips,18.225151861369685
+50,bike_trips,68177.3325710635,Stage 2,bike_share_trips,21.592111931885132
+51,bike_trips,50517.18097193809,Stage 2,bike_share_trips,16.022018124931993
+52,bike_trips,63992.84691424674,Stage 2,bike_share_trips,19.374497693174877
+53,bike_trips,59440.246351336646,Stage 2,bike_share_trips,18.663093642991356
+54,bike_trips,56871.55211680761,Stage 2,bike_share_trips,17.325673692634386
+55,bike_trips,56542.933964143165,Stage 2,bike_share_trips,17.121669151185717
+56,bike_trips,63349.28204809563,Stage 2,bike_share_trips,17.67945617637415
+57,bike_trips,52104.966542208866,Stage 2,bike_share_trips,15.281243373036437
+58,bike_trips,70350.35953044253,Stage 2,bike_share_trips,21.972454049761218
+59,bike_trips,66782.45593472819,Stage 2,bike_share_trips,21.05584439911617
+60,bike_trips,54196.2569320679,Stage 2,bike_share_trips,16.002107703409024
+61,bike_trips,62847.735915340505,Stage 2,bike_share_trips,19.00159137875319
+62,bike_trips,58807.055375608456,Stage 2,bike_share_trips,16.45592816636305
+63,bike_trips,62935.24958977136,Stage 2,bike_share_trips,21.24759011706157
+64,bike_trips,59069.73450929545,Stage 2,bike_share_trips,17.70775536197806
+65,bike_trips,68655.69918347437,Stage 2,bike_share_trips,20.731784945452485
+66,bike_trips,60070.50151898495,Stage 2,bike_share_trips,20.80720341969866
+67,bike_trips,55434.12875454715,Stage 2,bike_share_trips,18.072960828380147
+68,bike_trips,58242.03777040273,Stage 2,bike_share_trips,18.085858409796224
+69,bike_trips,55654.46752049889,Stage 2,bike_share_trips,17.262240960491113
+70,bike_trips,59117.903661232085,Stage 2,bike_share_trips,19.256848965401822
+71,bike_trips,59835.258856807974,Stage 2,bike_share_trips,17.080500621742395
+72,bike_trips,50816.70624449005,Stage 2,bike_share_trips,15.990269660866824
+73,bike_trips,53012.95608314774,Stage 2,bike_share_trips,16.43753208780648
+74,bike_trips,61593.42786653986,Stage 2,bike_share_trips,18.583185434863914
+75,bike_trips,59994.08585143638,Stage 2,bike_share_trips,18.733249414491745
+76,bike_trips,52924.0018905236,Stage 2,bike_share_trips,17.74801856267184
+77,bike_trips,61752.177273647205,Stage 2,bike_share_trips,18.95880508637714
+78,bike_trips,58054.26548112772,Stage 2,bike_share_trips,17.27820287261155
+79,bike_trips,69184.14814680633,Stage 2,bike_share_trips,20.099402591843607
+80,bike_trips,51959.85603170551,Stage 2,bike_share_trips,14.809344947972432
+81,bike_trips,67023.1560775468,Stage 2,bike_share_trips,20.60233881266485
+82,bike_trips,56169.48788785915,Stage 2,bike_share_trips,16.032712961487753
+83,bike_trips,66264.02129552308,Stage 2,bike_share_trips,22.001147402566424
+84,bike_trips,58932.00848880205,Stage 2,bike_share_trips,19.285576263795885
+85,bike_trips,71463.59019497219,Stage 2,bike_share_trips,21.20493426954819
+86,bike_trips,63659.1720043007,Stage 2,bike_share_trips,20.22226188410612
+87,bike_trips,55149.76475414079,Stage 2,bike_share_trips,15.948820515955452
+88,bike_trips,70208.71059204833,Stage 2,bike_share_trips,20.205344561975053
+89,bike_trips,55667.13747841368,Stage 2,bike_share_trips,17.52490901258291
+90,bike_trips,56404.24792703599,Stage 2,bike_share_trips,15.665177305610392
+91,bike_trips,58874.12038657881,Stage 2,bike_share_trips,17.330303497639765
+92,bike_trips,50976.313756363954,Stage 2,bike_share_trips,16.344170378918506
+93,bike_trips,54156.772590701396,Stage 2,bike_share_trips,17.204231627443008
+94,bike_trips,55117.13628094453,Stage 2,bike_share_trips,15.735622754866288
+95,bike_trips,56596.81717914564,Stage 2,bike_share_trips,17.678515763059124
+96,bike_trips,67163.10607071735,Stage 2,bike_share_trips,19.754064327175794
+97,bike_trips,58328.988948043676,Stage 2,bike_share_trips,17.945768641963983
+98,bike_trips,51056.51685620977,Stage 2,bike_share_trips,16.55633984592126
+99,bike_trips,62450.790289179145,Stage 2,bike_share_trips,17.748736652535104
+100,bike_trips,61261.66090082413,Stage 2,bike_share_trips,18.807846070614993
+1,bike_trips,60681.23060791413,Baseline,congestion_delay_hours,6745887.200646267
+2,bike_trips,60483.178226459044,Baseline,congestion_delay_hours,7534664.847887935
+3,bike_trips,58152.15236299549,Baseline,congestion_delay_hours,6546005.545376639
+4,bike_trips,53254.09336024922,Baseline,congestion_delay_hours,7303263.286539669
+5,bike_trips,56411.06385931199,Baseline,congestion_delay_hours,7411624.888677468
+6,bike_trips,54909.45819844605,Baseline,congestion_delay_hours,6218546.9269759
+7,bike_trips,51039.041415426145,Baseline,congestion_delay_hours,5855781.522022365
+8,bike_trips,61104.82966616044,Baseline,congestion_delay_hours,8196459.239665459
+9,bike_trips,55336.85850422417,Baseline,congestion_delay_hours,6381462.471608265
+10,bike_trips,51967.00494372061,Baseline,congestion_delay_hours,6094567.046360965
+11,bike_trips,52392.17145714276,Baseline,congestion_delay_hours,7420744.470554353
+12,bike_trips,59667.12273722054,Baseline,congestion_delay_hours,7464387.179663434
+13,bike_trips,60603.02933499737,Baseline,congestion_delay_hours,6858105.2504272675
+14,bike_trips,66808.44465831581,Baseline,congestion_delay_hours,8471786.348419711
+15,bike_trips,65405.286048457725,Baseline,congestion_delay_hours,7778688.80594192
+16,bike_trips,61024.56163741941,Baseline,congestion_delay_hours,6481027.064409534
+17,bike_trips,52654.34544644459,Baseline,congestion_delay_hours,5839008.6585762985
+18,bike_trips,60223.46094822289,Baseline,congestion_delay_hours,7431629.869794914
+19,bike_trips,65577.40620549355,Baseline,congestion_delay_hours,7501725.109803543
+20,bike_trips,57233.76963444921,Baseline,congestion_delay_hours,8445734.520212999
+21,bike_trips,58869.43557098901,Baseline,congestion_delay_hours,7011274.950222135
+22,bike_trips,59653.935641730575,Baseline,congestion_delay_hours,6690735.910163901
+23,bike_trips,60649.53208062603,Baseline,congestion_delay_hours,8132688.962333771
+24,bike_trips,59371.10498035454,Baseline,congestion_delay_hours,7297817.011162459
+25,bike_trips,60766.791798269194,Baseline,congestion_delay_hours,8407309.94200525
+26,bike_trips,51235.326135783136,Baseline,congestion_delay_hours,5810149.389856639
+27,bike_trips,62796.47438514611,Baseline,congestion_delay_hours,7664028.476588765
+28,bike_trips,61837.46480711475,Baseline,congestion_delay_hours,7405925.952882327
+29,bike_trips,63316.36241159241,Baseline,congestion_delay_hours,6083651.980075293
+30,bike_trips,61356.05134795811,Baseline,congestion_delay_hours,6630053.985348257
+31,bike_trips,67882.44407115832,Baseline,congestion_delay_hours,6651468.488818591
+32,bike_trips,49493.31545242891,Baseline,congestion_delay_hours,5581890.126535211
+33,bike_trips,58974.93571460622,Baseline,congestion_delay_hours,5899842.241488638
+34,bike_trips,62323.9882141265,Baseline,congestion_delay_hours,7298470.656055195
+35,bike_trips,72552.04644387624,Baseline,congestion_delay_hours,8023818.228762273
+36,bike_trips,55906.15667609096,Baseline,congestion_delay_hours,6810200.444056878
+37,bike_trips,59845.170618651675,Baseline,congestion_delay_hours,9011781.53293571
+38,bike_trips,55702.15013669133,Baseline,congestion_delay_hours,6212049.137188964
+39,bike_trips,61316.04712858794,Baseline,congestion_delay_hours,6414408.808625539
+40,bike_trips,66652.4332093785,Baseline,congestion_delay_hours,7515381.136369542
+41,bike_trips,50119.876744563604,Baseline,congestion_delay_hours,6888489.385557949
+42,bike_trips,58563.030323662155,Baseline,congestion_delay_hours,6893295.119051986
+43,bike_trips,51153.45358001732,Baseline,congestion_delay_hours,7630920.380280446
+44,bike_trips,57722.69123973871,Baseline,congestion_delay_hours,8395836.435324833
+45,bike_trips,64026.887131553376,Baseline,congestion_delay_hours,7932504.856668838
+46,bike_trips,62747.61715599434,Baseline,congestion_delay_hours,7225533.356164286
+47,bike_trips,67570.05722286196,Baseline,congestion_delay_hours,7706137.115727167
+48,bike_trips,60149.147662845084,Baseline,congestion_delay_hours,7600386.619377142
+49,bike_trips,62326.79940256455,Baseline,congestion_delay_hours,8135292.705469196
+50,bike_trips,68177.3325710635,Baseline,congestion_delay_hours,7226421.910062002
+51,bike_trips,50517.18097193809,Baseline,congestion_delay_hours,6493625.740814384
+52,bike_trips,63992.84691424674,Baseline,congestion_delay_hours,7618167.673787382
+53,bike_trips,59440.246351336646,Baseline,congestion_delay_hours,7001970.695690659
+54,bike_trips,56871.55211680761,Baseline,congestion_delay_hours,7437563.285860339
+55,bike_trips,56542.933964143165,Baseline,congestion_delay_hours,7336696.843399754
+56,bike_trips,63349.28204809563,Baseline,congestion_delay_hours,9176794.163867598
+57,bike_trips,52104.966542208866,Baseline,congestion_delay_hours,7686061.620403119
+58,bike_trips,70350.35953044253,Baseline,congestion_delay_hours,7483419.259505062
+59,bike_trips,66782.45593472819,Baseline,congestion_delay_hours,7173763.624358795
+60,bike_trips,54196.2569320679,Baseline,congestion_delay_hours,7692503.534459783
+61,bike_trips,62847.735915340505,Baseline,congestion_delay_hours,7762302.210913432
+62,bike_trips,58807.055375608456,Baseline,congestion_delay_hours,8789135.219467392
+63,bike_trips,62935.24958977136,Baseline,congestion_delay_hours,6178929.322088646
+64,bike_trips,59069.73450929545,Baseline,congestion_delay_hours,7791741.929393376
+65,bike_trips,68655.69918347437,Baseline,congestion_delay_hours,7761486.93905884
+66,bike_trips,60070.50151898495,Baseline,congestion_delay_hours,5862962.716748288
+67,bike_trips,55434.12875454715,Baseline,congestion_delay_hours,6330497.904771027
+68,bike_trips,58242.03777040273,Baseline,congestion_delay_hours,7224615.681062601
+69,bike_trips,55654.46752049889,Baseline,congestion_delay_hours,7025403.9985842975
+70,bike_trips,59117.903661232085,Baseline,congestion_delay_hours,6447605.662656666
+71,bike_trips,59835.258856807974,Baseline,congestion_delay_hours,8478236.789843082
+72,bike_trips,50816.70624449005,Baseline,congestion_delay_hours,6628610.614504115
+73,bike_trips,53012.95608314774,Baseline,congestion_delay_hours,6902115.247865099
+74,bike_trips,61593.42786653986,Baseline,congestion_delay_hours,7633516.51066461
+75,bike_trips,59994.08585143638,Baseline,congestion_delay_hours,7155305.373863317
+76,bike_trips,52924.0018905236,Baseline,congestion_delay_hours,5897384.249428619
+77,bike_trips,61752.177273647205,Baseline,congestion_delay_hours,7485133.831081947
+78,bike_trips,58054.26548112772,Baseline,congestion_delay_hours,7649729.442144431
+79,bike_trips,69184.14814680633,Baseline,congestion_delay_hours,8732321.052242465
+80,bike_trips,51959.85603170551,Baseline,congestion_delay_hours,8092816.099945181
+81,bike_trips,67023.1560775468,Baseline,congestion_delay_hours,7596799.476600489
+82,bike_trips,56169.48788785915,Baseline,congestion_delay_hours,8339353.444938894
+83,bike_trips,66264.02129552308,Baseline,congestion_delay_hours,6423751.903688909
+84,bike_trips,58932.00848880205,Baseline,congestion_delay_hours,6412893.425218512
+85,bike_trips,71463.59019497219,Baseline,congestion_delay_hours,8312468.341665246
+86,bike_trips,63659.1720043007,Baseline,congestion_delay_hours,6911742.856180247
+87,bike_trips,55149.76475414079,Baseline,congestion_delay_hours,8007758.921157743
+88,bike_trips,70208.71059204833,Baseline,congestion_delay_hours,9008673.688496042
+89,bike_trips,55667.13747841368,Baseline,congestion_delay_hours,6827939.674816777
+90,bike_trips,56404.24792703599,Baseline,congestion_delay_hours,8891431.385057531
+91,bike_trips,58874.12038657881,Baseline,congestion_delay_hours,7992077.196182181
+92,bike_trips,50976.313756363954,Baseline,congestion_delay_hours,6394832.556807584
+93,bike_trips,54156.772590701396,Baseline,congestion_delay_hours,6653402.461442669
+94,bike_trips,55117.13628094453,Baseline,congestion_delay_hours,8253360.074524148
+95,bike_trips,56596.81717914564,Baseline,congestion_delay_hours,7040158.577496284
+96,bike_trips,67163.10607071735,Baseline,congestion_delay_hours,8327176.902850445
+97,bike_trips,58328.988948043676,Baseline,congestion_delay_hours,7331088.10348387
+98,bike_trips,51056.51685620977,Baseline,congestion_delay_hours,6272651.104747837
+99,bike_trips,62450.790289179145,Baseline,congestion_delay_hours,8721308.735168226
+100,bike_trips,61261.66090082413,Baseline,congestion_delay_hours,7377877.435539506
+1,bike_trips,60681.23060791413,Stage 1,congestion_delay_hours,6672038.776224149
+2,bike_trips,60483.178226459044,Stage 1,congestion_delay_hours,7452210.555165931
+3,bike_trips,58152.15236299549,Stage 1,congestion_delay_hours,6475360.530214333
+4,bike_trips,53254.09336024922,Stage 1,congestion_delay_hours,7231556.6167232925
+5,bike_trips,56411.06385931199,Stage 1,congestion_delay_hours,7333399.53469596
+6,bike_trips,54909.45819844605,Stage 1,congestion_delay_hours,6159187.664570686
+7,bike_trips,51039.041415426145,Stage 1,congestion_delay_hours,5801473.171853412
+8,bike_trips,61104.82966616044,Stage 1,congestion_delay_hours,8103367.735858242
+9,bike_trips,55336.85850422417,Stage 1,congestion_delay_hours,6317303.313637469
+10,bike_trips,51967.00494372061,Stage 1,congestion_delay_hours,6036937.776423823
+11,bike_trips,52392.17145714276,Stage 1,congestion_delay_hours,7344712.432247405
+12,bike_trips,59667.12273722054,Stage 1,congestion_delay_hours,7384702.076317974
+13,bike_trips,60603.02933499737,Stage 1,congestion_delay_hours,6781683.21627226
+14,bike_trips,66808.44465831581,Stage 1,congestion_delay_hours,8377394.057965437
+15,bike_trips,65405.286048457725,Stage 1,congestion_delay_hours,7689317.635134011
+16,bike_trips,61024.56163741941,Stage 1,congestion_delay_hours,6409432.079431327
+17,bike_trips,52654.34544644459,Stage 1,congestion_delay_hours,5784401.1079328805
+18,bike_trips,60223.46094822289,Stage 1,congestion_delay_hours,7352651.422342573
+19,bike_trips,65577.40620549355,Stage 1,congestion_delay_hours,7417693.833463338
+20,bike_trips,57233.76963444921,Stage 1,congestion_delay_hours,8355808.036428265
+21,bike_trips,58869.43557098901,Stage 1,congestion_delay_hours,6933616.156670662
+22,bike_trips,59653.935641730575,Stage 1,congestion_delay_hours,6618385.182933524
+23,bike_trips,60649.53208062603,Stage 1,congestion_delay_hours,8041757.245949194
+24,bike_trips,59371.10498035454,Stage 1,congestion_delay_hours,7216266.859615169
+25,bike_trips,60766.791798269194,Stage 1,congestion_delay_hours,8315102.828738956
+26,bike_trips,51235.326135783136,Stage 1,congestion_delay_hours,5758774.70044127
+27,bike_trips,62796.47438514611,Stage 1,congestion_delay_hours,7577233.603038947
+28,bike_trips,61837.46480711475,Stage 1,congestion_delay_hours,7323080.988678606
+29,bike_trips,63316.36241159241,Stage 1,congestion_delay_hours,6016322.58285651
+30,bike_trips,61356.05134795811,Stage 1,congestion_delay_hours,6558606.9086247925
+31,bike_trips,67882.44407115832,Stage 1,congestion_delay_hours,6576121.123689044
+32,bike_trips,49493.31545242891,Stage 1,congestion_delay_hours,5531401.107164119
+33,bike_trips,58974.93571460622,Stage 1,congestion_delay_hours,5837891.343612625
+34,bike_trips,62323.9882141265,Stage 1,congestion_delay_hours,7216450.023258774
+35,bike_trips,72552.04644387624,Stage 1,congestion_delay_hours,7932676.631294268
+36,bike_trips,55906.15667609096,Stage 1,congestion_delay_hours,6735539.876983366
+37,bike_trips,59845.170618651675,Stage 1,congestion_delay_hours,8916514.015642969
+38,bike_trips,55702.15013669133,Stage 1,congestion_delay_hours,6148530.622047965
+39,bike_trips,61316.04712858794,Stage 1,congestion_delay_hours,6342872.524476327
+40,bike_trips,66652.4332093785,Stage 1,congestion_delay_hours,7431092.716729542
+41,bike_trips,50119.876744563604,Stage 1,congestion_delay_hours,6820693.567465479
+42,bike_trips,58563.030323662155,Stage 1,congestion_delay_hours,6817078.043524231
+43,bike_trips,51153.45358001732,Stage 1,congestion_delay_hours,7555468.433740404
+44,bike_trips,57722.69123973871,Stage 1,congestion_delay_hours,8307489.980199516
+45,bike_trips,64026.887131553376,Stage 1,congestion_delay_hours,7844659.884206362
+46,bike_trips,62747.61715599434,Stage 1,congestion_delay_hours,7145699.629881059
+47,bike_trips,67570.05722286196,Stage 1,congestion_delay_hours,7615694.939712695
+48,bike_trips,60149.147662845084,Stage 1,congestion_delay_hours,7517766.385030287
+49,bike_trips,62326.79940256455,Stage 1,congestion_delay_hours,8043131.266806273
+50,bike_trips,68177.3325710635,Stage 1,congestion_delay_hours,7143818.060540388
+51,bike_trips,50517.18097193809,Stage 1,congestion_delay_hours,6431096.985577156
+52,bike_trips,63992.84691424674,Stage 1,congestion_delay_hours,7530260.05928067
+53,bike_trips,59440.246351336646,Stage 1,congestion_delay_hours,6926159.342481111
+54,bike_trips,56871.55211680761,Stage 1,congestion_delay_hours,7360828.205517871
+55,bike_trips,56542.933964143165,Stage 1,congestion_delay_hours,7256316.196325939
+56,bike_trips,63349.28204809563,Stage 1,congestion_delay_hours,9079867.262543736
+57,bike_trips,52104.966542208866,Stage 1,congestion_delay_hours,7608537.999366552
+58,bike_trips,70350.35953044253,Stage 1,congestion_delay_hours,7396863.511852831
+59,bike_trips,66782.45593472819,Stage 1,congestion_delay_hours,7090525.156535999
+60,bike_trips,54196.2569320679,Stage 1,congestion_delay_hours,7612708.549467935
+61,bike_trips,62847.735915340505,Stage 1,congestion_delay_hours,7677354.548353046
+62,bike_trips,58807.055375608456,Stage 1,congestion_delay_hours,8695597.197976371
+63,bike_trips,62935.24958977136,Stage 1,congestion_delay_hours,6111632.317347127
+64,bike_trips,59069.73450929545,Stage 1,congestion_delay_hours,7709724.772469452
+65,bike_trips,68655.69918347437,Stage 1,congestion_delay_hours,7668805.6331495065
+66,bike_trips,60070.50151898495,Stage 1,congestion_delay_hours,5804689.573789888
+67,bike_trips,55434.12875454715,Stage 1,congestion_delay_hours,6265770.32107096
+68,bike_trips,58242.03777040273,Stage 1,congestion_delay_hours,7150020.012826838
+69,bike_trips,55654.46752049889,Stage 1,congestion_delay_hours,6951545.530812187
+70,bike_trips,59117.903661232085,Stage 1,congestion_delay_hours,6378182.574487816
+71,bike_trips,59835.258856807974,Stage 1,congestion_delay_hours,8385510.964706184
+72,bike_trips,50816.70624449005,Stage 1,congestion_delay_hours,6564719.965155707
+73,bike_trips,53012.95608314774,Stage 1,congestion_delay_hours,6831647.899732286
+74,bike_trips,61593.42786653986,Stage 1,congestion_delay_hours,7547733.658464164
+75,bike_trips,59994.08585143638,Stage 1,congestion_delay_hours,7078892.124876824
+76,bike_trips,52924.0018905236,Stage 1,congestion_delay_hours,5840968.535225483
+77,bike_trips,61752.177273647205,Stage 1,congestion_delay_hours,7404088.782372423
+78,bike_trips,58054.26548112772,Stage 1,congestion_delay_hours,7564413.829851542
+79,bike_trips,69184.14814680633,Stage 1,congestion_delay_hours,8636288.318839857
+80,bike_trips,51959.85603170551,Stage 1,congestion_delay_hours,8010847.616593708
+81,bike_trips,67023.1560775468,Stage 1,congestion_delay_hours,7509493.745522803
+82,bike_trips,56169.48788785915,Stage 1,congestion_delay_hours,8251333.11090698
+83,bike_trips,66264.02129552308,Stage 1,congestion_delay_hours,6350117.083853617
+84,bike_trips,58932.00848880205,Stage 1,congestion_delay_hours,6345269.118255254
+85,bike_trips,71463.59019497219,Stage 1,congestion_delay_hours,8216669.020157357
+86,bike_trips,63659.1720043007,Stage 1,congestion_delay_hours,6833065.078237746
+87,bike_trips,55149.76475414079,Stage 1,congestion_delay_hours,7922531.466536144
+88,bike_trips,70208.71059204833,Stage 1,congestion_delay_hours,8910888.925072985
+89,bike_trips,55667.13747841368,Stage 1,congestion_delay_hours,6756943.248128515
+90,bike_trips,56404.24792703599,Stage 1,congestion_delay_hours,8800687.79375487
+91,bike_trips,58874.12038657881,Stage 1,congestion_delay_hours,7905825.446253571
+92,bike_trips,50976.313756363954,Stage 1,congestion_delay_hours,6333843.722334439
+93,bike_trips,54156.772590701396,Stage 1,congestion_delay_hours,6586225.289598937
+94,bike_trips,55117.13628094453,Stage 1,congestion_delay_hours,8166677.1432554
+95,bike_trips,56596.81717914564,Stage 1,congestion_delay_hours,6967918.229643606
+96,bike_trips,67163.10607071735,Stage 1,congestion_delay_hours,8233825.215907755
+97,bike_trips,58328.988948043676,Stage 1,congestion_delay_hours,7254093.440631766
+98,bike_trips,51056.51685620977,Stage 1,congestion_delay_hours,6213868.261809914
+99,bike_trips,62450.790289179145,Stage 1,congestion_delay_hours,8626494.055499917
+100,bike_trips,61261.66090082413,Stage 1,congestion_delay_hours,7295893.615084844
+1,bike_trips,60681.23060791413,Stage 2,congestion_delay_hours,6746145.047931378
+2,bike_trips,60483.178226459044,Stage 2,congestion_delay_hours,7533974.423098429
+3,bike_trips,58152.15236299549,Stage 2,congestion_delay_hours,6545784.203042545
+4,bike_trips,53254.09336024922,Stage 2,congestion_delay_hours,7301989.872828985
+5,bike_trips,56411.06385931199,Stage 2,congestion_delay_hours,7410285.902269564
+6,bike_trips,54909.45819844605,Stage 2,congestion_delay_hours,6221604.186213577
+7,bike_trips,51039.041415426145,Stage 2,congestion_delay_hours,5859939.2406305615
+8,bike_trips,61104.82966616044,Stage 2,congestion_delay_hours,8196257.029596262
+9,bike_trips,55336.85850422417,Stage 2,congestion_delay_hours,6382173.783175579
+10,bike_trips,51967.00494372061,Stage 2,congestion_delay_hours,6097590.036913039
+11,bike_trips,52392.17145714276,Stage 2,congestion_delay_hours,7418542.639044049
+12,bike_trips,59667.12273722054,Stage 2,congestion_delay_hours,7463521.877823857
+13,bike_trips,60603.02933499737,Stage 2,congestion_delay_hours,6858157.642805491
+14,bike_trips,66808.44465831581,Stage 2,congestion_delay_hours,8471440.844881516
+15,bike_trips,65405.286048457725,Stage 2,congestion_delay_hours,7779331.352035581
+16,bike_trips,61024.56163741941,Stage 2,congestion_delay_hours,6481232.02269385
+17,bike_trips,52654.34544644459,Stage 2,congestion_delay_hours,5843338.790614631
+18,bike_trips,60223.46094822289,Stage 2,congestion_delay_hours,7430939.237798365
+19,bike_trips,65577.40620549355,Stage 2,congestion_delay_hours,7502170.667878103
+20,bike_trips,57233.76963444921,Stage 2,congestion_delay_hours,8441837.281088807
+21,bike_trips,58869.43557098901,Stage 2,congestion_delay_hours,7010915.295283562
+22,bike_trips,59653.935641730575,Stage 2,congestion_delay_hours,6690895.292128561
+23,bike_trips,60649.53208062603,Stage 2,congestion_delay_hours,8131353.831098251
+24,bike_trips,59371.10498035454,Stage 2,congestion_delay_hours,7297477.641407783
+25,bike_trips,60766.791798269194,Stage 2,congestion_delay_hours,8405262.22190159
+26,bike_trips,51235.326135783136,Stage 2,congestion_delay_hours,5816039.011420378
+27,bike_trips,62796.47438514611,Stage 2,congestion_delay_hours,7664105.527394393
+28,bike_trips,61837.46480711475,Stage 2,congestion_delay_hours,7405931.763324988
+29,bike_trips,63316.36241159241,Stage 2,congestion_delay_hours,6084318.242392786
+30,bike_trips,61356.05134795811,Stage 2,congestion_delay_hours,6630813.168797499
+31,bike_trips,67882.44407115832,Stage 2,congestion_delay_hours,6653236.283218567
+32,bike_trips,49493.31545242891,Stage 2,congestion_delay_hours,5587071.80572102
+33,bike_trips,58974.93571460622,Stage 2,congestion_delay_hours,5901567.052013023
+34,bike_trips,62323.9882141265,Stage 2,congestion_delay_hours,7298724.469308332
+35,bike_trips,72552.04644387624,Stage 2,congestion_delay_hours,8024897.255715266
+36,bike_trips,55906.15667609096,Stage 2,congestion_delay_hours,6809219.0444760155
+37,bike_trips,59845.170618651675,Stage 2,congestion_delay_hours,9008494.808941007
+38,bike_trips,55702.15013669133,Stage 2,congestion_delay_hours,6212897.067499663
+39,bike_trips,61316.04712858794,Stage 2,congestion_delay_hours,6414489.133819781
+40,bike_trips,66652.4332093785,Stage 2,congestion_delay_hours,7515950.35780525
+41,bike_trips,50119.876744563604,Stage 2,congestion_delay_hours,6887270.539204093
+42,bike_trips,58563.030323662155,Stage 2,congestion_delay_hours,6892888.331403524
+43,bike_trips,51153.45358001732,Stage 2,congestion_delay_hours,7627950.61166274
+44,bike_trips,57722.69123973871,Stage 2,congestion_delay_hours,8391246.67016641
+45,bike_trips,64026.887131553376,Stage 2,congestion_delay_hours,7931477.919108522
+46,bike_trips,62747.61715599434,Stage 2,congestion_delay_hours,7225840.239759585
+47,bike_trips,67570.05722286196,Stage 2,congestion_delay_hours,7707878.965139333
+48,bike_trips,60149.147662845084,Stage 2,congestion_delay_hours,7599425.532082324
+49,bike_trips,62326.79940256455,Stage 2,congestion_delay_hours,8134933.649868535
+50,bike_trips,68177.3325710635,Stage 2,congestion_delay_hours,7227932.861863899
+51,bike_trips,50517.18097193809,Stage 2,congestion_delay_hours,6494055.017328624
+52,bike_trips,63992.84691424674,Stage 2,congestion_delay_hours,7618982.193381021
+53,bike_trips,59440.246351336646,Stage 2,congestion_delay_hours,7001840.009108069
+54,bike_trips,56871.55211680761,Stage 2,congestion_delay_hours,7436254.249941333
+55,bike_trips,56542.933964143165,Stage 2,congestion_delay_hours,7335647.692310863
+56,bike_trips,63349.28204809563,Stage 2,congestion_delay_hours,9173509.244488996
+57,bike_trips,52104.966542208866,Stage 2,congestion_delay_hours,7683095.249299182
+58,bike_trips,70350.35953044253,Stage 2,congestion_delay_hours,7485117.096730178
+59,bike_trips,66782.45593472819,Stage 2,congestion_delay_hours,7175311.01792683
+60,bike_trips,54196.2569320679,Stage 2,congestion_delay_hours,7689998.120245288
+61,bike_trips,62847.735915340505,Stage 2,congestion_delay_hours,7761379.061055568
+62,bike_trips,58807.055375608456,Stage 2,congestion_delay_hours,8785934.284494463
+63,bike_trips,62935.24958977136,Stage 2,congestion_delay_hours,6179965.725351679
+64,bike_trips,59069.73450929545,Stage 2,congestion_delay_hours,7789699.511973126
+65,bike_trips,68655.69918347437,Stage 2,congestion_delay_hours,7764366.674745571
+66,bike_trips,60070.50151898495,Stage 2,congestion_delay_hours,5867128.820977429
+67,bike_trips,55434.12875454715,Stage 2,congestion_delay_hours,6330845.785909959
+68,bike_trips,58242.03777040273,Stage 2,congestion_delay_hours,7224184.358256451
+69,bike_trips,55654.46752049889,Stage 2,congestion_delay_hours,7024607.257050022
+70,bike_trips,59117.903661232085,Stage 2,congestion_delay_hours,6447715.615477938
+71,bike_trips,59835.258856807974,Stage 2,congestion_delay_hours,8476073.884669062
+72,bike_trips,50816.70624449005,Stage 2,congestion_delay_hours,6628627.091145477
+73,bike_trips,53012.95608314774,Stage 2,congestion_delay_hours,6901135.018897782
+74,bike_trips,61593.42786653986,Stage 2,congestion_delay_hours,7633293.3954842
+75,bike_trips,59994.08585143638,Stage 2,congestion_delay_hours,7155173.472455326
+76,bike_trips,52924.0018905236,Stage 2,congestion_delay_hours,5900861.001015465
+77,bike_trips,61752.177273647205,Stage 2,congestion_delay_hours,7484654.504188758
+78,bike_trips,58054.26548112772,Stage 2,congestion_delay_hours,7648888.704597889
+79,bike_trips,69184.14814680633,Stage 2,congestion_delay_hours,8731694.401637224
+80,bike_trips,51959.85603170551,Stage 2,congestion_delay_hours,8088559.396899386
+81,bike_trips,67023.1560775468,Stage 2,congestion_delay_hours,7597843.598845878
+82,bike_trips,56169.48788785915,Stage 2,congestion_delay_hours,8335308.266036988
+83,bike_trips,66264.02129552308,Stage 2,congestion_delay_hours,6424923.971728261
+84,bike_trips,58932.00848880205,Stage 2,congestion_delay_hours,6413442.226674843
+85,bike_trips,71463.59019497219,Stage 2,congestion_delay_hours,8314925.6453513
+86,bike_trips,63659.1720043007,Stage 2,congestion_delay_hours,6912501.865210146
+87,bike_trips,55149.76475414079,Stage 2,congestion_delay_hours,8004964.840537382
+88,bike_trips,70208.71059204833,Stage 2,congestion_delay_hours,9007513.888199324
+89,bike_trips,55667.13747841368,Stage 2,congestion_delay_hours,6827530.889279751
+90,bike_trips,56404.24792703599,Stage 2,congestion_delay_hours,8885604.59104273
+91,bike_trips,58874.12038657881,Stage 2,congestion_delay_hours,7989809.212023955
+92,bike_trips,50976.313756363954,Stage 2,congestion_delay_hours,6396150.631663418
+93,bike_trips,54156.772590701396,Stage 2,congestion_delay_hours,6653363.586643237
+94,bike_trips,55117.13628094453,Stage 2,congestion_delay_hours,8249501.300607077
+95,bike_trips,56596.81717914564,Stage 2,congestion_delay_hours,7039838.892561995
+96,bike_trips,67163.10607071735,Stage 2,congestion_delay_hours,8327004.260106888
+97,bike_trips,58328.988948043676,Stage 2,congestion_delay_hours,7330294.82718528
+98,bike_trips,51056.51685620977,Stage 2,congestion_delay_hours,6275085.157509992
+99,bike_trips,62450.790289179145,Stage 2,congestion_delay_hours,8719412.181735937
+100,bike_trips,61261.66090082413,Stage 2,congestion_delay_hours,7377738.17080957

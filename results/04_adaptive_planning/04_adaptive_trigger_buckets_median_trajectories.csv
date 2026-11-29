@@ -1,0 +1,401 @@
+﻿package,opening_cohort,year,indicator,median
+Stage 1,Early opening (≤ Y15),1,bike_trips,53262.42842647108
+Stage 1,Early opening (≤ Y15),2,bike_trips,54897.00489494017
+Stage 1,Early opening (≤ Y15),3,bike_trips,55734.84457388574
+Stage 1,Early opening (≤ Y15),4,bike_trips,56391.18701875276
+Stage 1,Early opening (≤ Y15),5,bike_trips,57045.14038452404
+Stage 1,Early opening (≤ Y15),6,bike_trips,57727.55232686075
+Stage 1,Early opening (≤ Y15),7,bike_trips,58401.89448908708
+Stage 1,Early opening (≤ Y15),8,bike_trips,59015.175109920594
+Stage 1,Early opening (≤ Y15),9,bike_trips,59552.18096314928
+Stage 1,Early opening (≤ Y15),10,bike_trips,60049.07958458207
+Stage 1,Early opening (≤ Y15),11,bike_trips,60546.317872315965
+Stage 1,Early opening (≤ Y15),12,bike_trips,61072.88632243277
+Stage 1,Early opening (≤ Y15),13,bike_trips,61577.48885383777
+Stage 1,Early opening (≤ Y15),14,bike_trips,62074.36785088071
+Stage 1,Early opening (≤ Y15),15,bike_trips,62569.203732022375
+Stage 1,Early opening (≤ Y15),16,bike_trips,63069.06693552287
+Stage 1,Early opening (≤ Y15),17,bike_trips,63577.64332857242
+Stage 1,Early opening (≤ Y15),18,bike_trips,64111.605203641986
+Stage 1,Early opening (≤ Y15),19,bike_trips,64643.88340922292
+Stage 1,Early opening (≤ Y15),20,bike_trips,65174.61983870192
+Stage 1,Early opening (≤ Y15),21,bike_trips,65719.9977440353
+Stage 1,Early opening (≤ Y15),22,bike_trips,66288.7879283019
+Stage 1,Early opening (≤ Y15),23,bike_trips,66818.89772721476
+Stage 1,Early opening (≤ Y15),24,bike_trips,67330.79432416412
+Stage 1,Early opening (≤ Y15),25,bike_trips,67843.75095529613
+Stage 1,Early opening (≤ Y15),26,bike_trips,68391.5385924256
+Stage 1,Early opening (≤ Y15),27,bike_trips,69440.6473588499
+Stage 1,Early opening (≤ Y15),28,bike_trips,70002.92556238893
+Stage 1,Early opening (≤ Y15),29,bike_trips,70565.04472454273
+Stage 1,Early opening (≤ Y15),30,bike_trips,71127.08287721682
+Stage 1,Early opening (≤ Y15),31,bike_trips,71697.03484348935
+Stage 1,Early opening (≤ Y15),32,bike_trips,72274.63797607014
+Stage 1,Early opening (≤ Y15),33,bike_trips,72861.2614118859
+Stage 1,Early opening (≤ Y15),34,bike_trips,73447.99314367582
+Stage 1,Early opening (≤ Y15),35,bike_trips,74034.8842942708
+Stage 1,Early opening (≤ Y15),36,bike_trips,74633.97821281501
+Stage 1,Early opening (≤ Y15),37,bike_trips,75250.01010411733
+Stage 1,Early opening (≤ Y15),38,bike_trips,75867.4529074369
+Stage 1,Early opening (≤ Y15),39,bike_trips,76488.77500426958
+Stage 1,Early opening (≤ Y15),40,bike_trips,77113.04468090336
+Stage 1,Early opening (≤ Y15),1,bike_share_trips,0.1687595759995706
+Stage 1,Early opening (≤ Y15),2,bike_share_trips,0.1733293432898968
+Stage 1,Early opening (≤ Y15),3,bike_share_trips,0.17526863485015381
+Stage 1,Early opening (≤ Y15),4,bike_share_trips,0.17678126986399667
+Stage 1,Early opening (≤ Y15),5,bike_share_trips,0.17815361906248894
+Stage 1,Early opening (≤ Y15),6,bike_share_trips,0.17932929118321256
+Stage 1,Early opening (≤ Y15),7,bike_share_trips,0.180526715864216
+Stage 1,Early opening (≤ Y15),8,bike_share_trips,0.18158431334600617
+Stage 1,Early opening (≤ Y15),9,bike_share_trips,0.18260625769651062
+Stage 1,Early opening (≤ Y15),10,bike_share_trips,0.183702331034012
+Stage 1,Early opening (≤ Y15),11,bike_share_trips,0.18468746690049642
+Stage 1,Early opening (≤ Y15),12,bike_share_trips,0.1856191937755997
+Stage 1,Early opening (≤ Y15),13,bike_share_trips,0.1865118314342637
+Stage 1,Early opening (≤ Y15),14,bike_share_trips,0.1874201394288359
+Stage 1,Early opening (≤ Y15),15,bike_share_trips,0.18833822372352965
+Stage 1,Early opening (≤ Y15),16,bike_share_trips,0.1893005722629903
+Stage 1,Early opening (≤ Y15),17,bike_share_trips,0.19025231798596923
+Stage 1,Early opening (≤ Y15),18,bike_share_trips,0.19125742730768192
+Stage 1,Early opening (≤ Y15),19,bike_share_trips,0.1923215891497419
+Stage 1,Early opening (≤ Y15),20,bike_share_trips,0.19362264117994332
+Stage 1,Early opening (≤ Y15),21,bike_share_trips,0.19453566728960933
+Stage 1,Early opening (≤ Y15),22,bike_share_trips,0.19541177845697555
+Stage 1,Early opening (≤ Y15),23,bike_share_trips,0.1962796037719265
+Stage 1,Early opening (≤ Y15),24,bike_share_trips,0.1974420707922896
+Stage 1,Early opening (≤ Y15),25,bike_share_trips,0.1982116844276745
+Stage 1,Early opening (≤ Y15),26,bike_share_trips,0.19898286262034642
+Stage 1,Early opening (≤ Y15),27,bike_share_trips,0.20012849669212804
+Stage 1,Early opening (≤ Y15),28,bike_share_trips,0.20147421879825161
+Stage 1,Early opening (≤ Y15),29,bike_share_trips,0.20275915975129777
+Stage 1,Early opening (≤ Y15),30,bike_share_trips,0.20363906962167294
+Stage 1,Early opening (≤ Y15),31,bike_share_trips,0.20451359969665484
+Stage 1,Early opening (≤ Y15),32,bike_share_trips,0.20535484533044318
+Stage 1,Early opening (≤ Y15),33,bike_share_trips,0.20616594744605365
+Stage 1,Early opening (≤ Y15),34,bike_share_trips,0.2069436131437294
+Stage 1,Early opening (≤ Y15),35,bike_share_trips,0.20771579186662475
+Stage 1,Early opening (≤ Y15),36,bike_share_trips,0.2085899244801369
+Stage 1,Early opening (≤ Y15),37,bike_share_trips,0.2093820217782005
+Stage 1,Early opening (≤ Y15),38,bike_share_trips,0.21017523931768478
+Stage 1,Early opening (≤ Y15),39,bike_share_trips,0.21110909556872753
+Stage 1,Early opening (≤ Y15),40,bike_share_trips,0.21204058022408737
+Stage 2,No opening,1,bike_trips,53262.42842647108
+Stage 2,No opening,2,bike_trips,54495.71003545314
+Stage 2,No opening,3,bike_trips,54953.88394536848
+Stage 2,No opening,4,bike_trips,55170.0837022755
+Stage 2,No opening,5,bike_trips,55442.638879219376
+Stage 2,No opening,6,bike_trips,55715.53215515788
+Stage 2,No opening,7,bike_trips,55902.384523396555
+Stage 2,No opening,8,bike_trips,56023.5625395033
+Stage 2,No opening,9,bike_trips,56138.38505830054
+Stage 2,No opening,10,bike_trips,56259.93659924492
+Stage 2,No opening,11,bike_trips,56366.182228329126
+Stage 2,No opening,12,bike_trips,56483.39862836723
+Stage 2,No opening,13,bike_trips,56626.23535783909
+Stage 2,No opening,14,bike_trips,56745.52327206662
+Stage 2,No opening,15,bike_trips,56833.04056614537
+Stage 2,No opening,16,bike_trips,56904.91183748704
+Stage 2,No opening,17,bike_trips,56971.30252375746
+Stage 2,No opening,18,bike_trips,57031.18891992542
+Stage 2,No opening,19,bike_trips,57084.9645824896
+Stage 2,No opening,20,bike_trips,57132.96650435073
+Stage 2,No opening,21,bike_trips,57175.23729141481
+Stage 2,No opening,22,bike_trips,57212.029151595765
+Stage 2,No opening,23,bike_trips,57283.30687233104
+Stage 2,No opening,24,bike_trips,57356.48837912858
+Stage 2,No opening,25,bike_trips,57426.70736244132
+Stage 2,No opening,26,bike_trips,57494.08560119194
+Stage 2,No opening,27,bike_trips,57548.372789205016
+Stage 2,No opening,28,bike_trips,57593.61043080817
+Stage 2,No opening,29,bike_trips,57658.14596587475
+Stage 2,No opening,30,bike_trips,57719.13485832658
+Stage 2,No opening,31,bike_trips,57776.620723377826
+Stage 2,No opening,32,bike_trips,57830.643319889736
+Stage 2,No opening,33,bike_trips,57881.23900373794
+Stage 2,No opening,34,bike_trips,57928.44111590663
+Stage 2,No opening,35,bike_trips,57972.280316361415
+Stage 2,No opening,36,bike_trips,58012.78487261484
+Stage 2,No opening,37,bike_trips,58049.98091022431
+Stage 2,No opening,38,bike_trips,58083.89263113904
+Stage 2,No opening,39,bike_trips,58117.08392669862
+Stage 2,No opening,40,bike_trips,58159.24532681416
+Stage 2,No opening,1,bike_share_trips,0.1687595759995706
+Stage 2,No opening,2,bike_share_trips,0.17207794277282423
+Stage 2,No opening,3,bike_share_trips,0.17300995103172406
+Stage 2,No opening,4,bike_share_trips,0.17359251515336108
+Stage 2,No opening,5,bike_share_trips,0.1741636448706138
+Stage 2,No opening,6,bike_share_trips,0.1745858712259984
+Stage 2,No opening,7,bike_share_trips,0.17471410454269642
+Stage 2,No opening,8,bike_share_trips,0.1748175535489273
+Stage 2,No opening,9,bike_share_trips,0.17488289112605043
+Stage 2,No opening,10,bike_share_trips,0.17494451088290114
+Stage 2,No opening,11,bike_share_trips,0.17502508331331873
+Stage 2,No opening,12,bike_share_trips,0.1750987638132725
+Stage 2,No opening,13,bike_share_trips,0.17515314448114652
+Stage 2,No opening,14,bike_share_trips,0.17519066686367313
+Stage 2,No opening,15,bike_share_trips,0.17521329670434937
+Stage 2,No opening,16,bike_share_trips,0.1752226438603084
+Stage 2,No opening,17,bike_share_trips,0.1752200460819286
+Stage 2,No opening,18,bike_share_trips,0.17520662910672247
+Stage 2,No opening,19,bike_share_trips,0.17513906426258427
+Stage 2,No opening,20,bike_share_trips,0.17502328974253073
+Stage 2,No opening,21,bike_share_trips,0.17489526243869327
+Stage 2,No opening,22,bike_share_trips,0.1747558358666058
+Stage 2,No opening,23,bike_share_trips,0.17460650756726953
+Stage 2,No opening,24,bike_share_trips,0.17444794130608443
+Stage 2,No opening,25,bike_share_trips,0.17426564837074676
+Stage 2,No opening,26,bike_share_trips,0.1740932575129419
+Stage 2,No opening,27,bike_share_trips,0.17393462159870587
+Stage 2,No opening,28,bike_share_trips,0.17376925416743155
+Stage 2,No opening,29,bike_share_trips,0.17359752233919534
+Stage 2,No opening,30,bike_share_trips,0.17350730227825517
+Stage 2,No opening,31,bike_share_trips,0.17343287063190066
+Stage 2,No opening,32,bike_share_trips,0.1733552082179955
+Stage 2,No opening,33,bike_share_trips,0.173277833927668
+Stage 2,No opening,34,bike_share_trips,0.17320724646859112
+Stage 2,No opening,35,bike_share_trips,0.17313361296837743
+Stage 2,No opening,36,bike_share_trips,0.17305706962571507
+Stage 2,No opening,37,bike_share_trips,0.17297774272358538
+Stage 2,No opening,38,bike_share_trips,0.1728957496084108
+Stage 2,No opening,39,bike_share_trips,0.1728033181994978
+Stage 2,No opening,40,bike_share_trips,0.17266337227413447
+Stage 2,Early opening (≤ Y15),1,bike_trips,53262.42842647108
+Stage 2,Early opening (≤ Y15),2,bike_trips,55746.135178701945
+Stage 2,Early opening (≤ Y15),3,bike_trips,57341.68164362367
+Stage 2,Early opening (≤ Y15),4,bike_trips,58818.11080455334
+Stage 2,Early opening (≤ Y15),5,bike_trips,60248.56593248878
+Stage 2,Early opening (≤ Y15),6,bike_trips,61715.04648113304
+Stage 2,Early opening (≤ Y15),7,bike_trips,62991.374183894055
+Stage 2,Early opening (≤ Y15),8,bike_trips,64290.70513980973
+Stage 2,Early opening (≤ Y15),9,bike_trips,65760.43160740894
+Stage 2,Early opening (≤ Y15),10,bike_trips,67238.15158407849
+Stage 2,Early opening (≤ Y15),11,bike_trips,68725.05936711247
+Stage 2,Early opening (≤ Y15),12,bike_trips,70222.03266036537
+Stage 2,Early opening (≤ Y15),13,bike_trips,71703.17627917445
+Stage 2,Early opening (≤ Y15),14,bike_trips,73363.98857664772
+Stage 2,Early opening (≤ Y15),15,bike_trips,75247.68026736408
+Stage 2,Early opening (≤ Y15),16,bike_trips,76853.05956208844
+Stage 2,Early opening (≤ Y15),17,bike_trips,78469.97291705913
+Stage 2,Early opening (≤ Y15),18,bike_trips,80100.7068630445
+Stage 2,Early opening (≤ Y15),19,bike_trips,81754.6792230903
+Stage 2,Early opening (≤ Y15),20,bike_trips,83421.16008638115
+Stage 2,Early opening (≤ Y15),21,bike_trips,85107.55282584544
+Stage 2,Early opening (≤ Y15),22,bike_trips,86815.11227786318
+Stage 2,Early opening (≤ Y15),23,bike_trips,88535.44386841013
+Stage 2,Early opening (≤ Y15),24,bike_trips,90268.71223556077
+Stage 2,Early opening (≤ Y15),25,bike_trips,92015.06252288213
+Stage 2,Early opening (≤ Y15),26,bike_trips,93774.62340491165
+Stage 2,Early opening (≤ Y15),27,bike_trips,95547.50954768216
+Stage 2,Early opening (≤ Y15),28,bike_trips,97333.82362673963
+Stage 2,Early opening (≤ Y15),29,bike_trips,99133.65799511161
+Stage 2,Early opening (≤ Y15),30,bike_trips,100947.09607183424
+Stage 2,Early opening (≤ Y15),31,bike_trips,102774.21350551868
+Stage 2,Early opening (≤ Y15),32,bike_trips,104615.07915540095
+Stage 2,Early opening (≤ Y15),33,bike_trips,106469.75592323598
+Stage 2,Early opening (≤ Y15),34,bike_trips,108338.3014624744
+Stage 2,Early opening (≤ Y15),35,bike_trips,110220.76878583884
+Stage 2,Early opening (≤ Y15),36,bike_trips,112117.20678828421
+Stage 2,Early opening (≤ Y15),37,bike_trips,114027.66069909907
+Stage 2,Early opening (≤ Y15),38,bike_trips,115952.17247435899
+Stage 2,Early opening (≤ Y15),39,bike_trips,117890.78113892354
+Stage 2,Early opening (≤ Y15),40,bike_trips,119843.52308555618
+Stage 2,Early opening (≤ Y15),1,bike_share_trips,0.1687595759995706
+Stage 2,Early opening (≤ Y15),2,bike_share_trips,0.17531374024267415
+Stage 2,Early opening (≤ Y15),3,bike_share_trips,0.1787921573104799
+Stage 2,Early opening (≤ Y15),4,bike_share_trips,0.18168878411215159
+Stage 2,Early opening (≤ Y15),5,bike_share_trips,0.18448293475535602
+Stage 2,Early opening (≤ Y15),6,bike_share_trips,0.18727648721169982
+Stage 2,Early opening (≤ Y15),7,bike_share_trips,0.19027741575488039
+Stage 2,Early opening (≤ Y15),8,bike_share_trips,0.19294783380875233
+Stage 2,Early opening (≤ Y15),9,bike_share_trips,0.19551160050519809
+Stage 2,Early opening (≤ Y15),10,bike_share_trips,0.19813179542950252
+Stage 2,Early opening (≤ Y15),11,bike_share_trips,0.20067691505780508
+Stage 2,Early opening (≤ Y15),12,bike_share_trips,0.20319770913544621
+Stage 2,Early opening (≤ Y15),13,bike_share_trips,0.20569782233454523
+Stage 2,Early opening (≤ Y15),14,bike_share_trips,0.20950455393226902
+Stage 2,Early opening (≤ Y15),15,bike_share_trips,0.21222920057399938
+Stage 2,Early opening (≤ Y15),16,bike_share_trips,0.21523579978320603
+Stage 2,Early opening (≤ Y15),17,bike_share_trips,0.21776081066039873
+Stage 2,Early opening (≤ Y15),18,bike_share_trips,0.2204366350549928
+Stage 2,Early opening (≤ Y15),19,bike_share_trips,0.22326214965811597
+Stage 2,Early opening (≤ Y15),20,bike_share_trips,0.22607853639450703
+Stage 2,Early opening (≤ Y15),21,bike_share_trips,0.22890591435516022
+Stage 2,Early opening (≤ Y15),22,bike_share_trips,0.23174738594945762
+Stage 2,Early opening (≤ Y15),23,bike_share_trips,0.2345803944717421
+Stage 2,Early opening (≤ Y15),24,bike_share_trips,0.23740556051821654
+Stage 2,Early opening (≤ Y15),25,bike_share_trips,0.2402234355831031
+Stage 2,Early opening (≤ Y15),26,bike_share_trips,0.24303451241551924
+Stage 2,Early opening (≤ Y15),27,bike_share_trips,0.24583923347355635
+Stage 2,Early opening (≤ Y15),28,bike_share_trips,0.24863799788393595
+Stage 2,Early opening (≤ Y15),29,bike_share_trips,0.25143116721628705
+Stage 2,Early opening (≤ Y15),30,bike_share_trips,0.2542190703085658
+Stage 2,Early opening (≤ Y15),31,bike_share_trips,0.257002007326521
+Stage 2,Early opening (≤ Y15),32,bike_share_trips,0.25978025320000614
+Stage 2,Early opening (≤ Y15),33,bike_share_trips,0.26255406054862884
+Stage 2,Early opening (≤ Y15),34,bike_share_trips,0.2653236621860815
+Stage 2,Early opening (≤ Y15),35,bike_share_trips,0.26808927327466847
+Stage 2,Early opening (≤ Y15),36,bike_share_trips,0.27085109318768036
+Stage 2,Early opening (≤ Y15),37,bike_share_trips,0.27360930712641274
+Stage 2,Early opening (≤ Y15),38,bike_share_trips,0.276364087530049
+Stage 2,Early opening (≤ Y15),39,bike_share_trips,0.2791155953098161
+Stage 2,Early opening (≤ Y15),40,bike_share_trips,0.2818639809333648
+Stage 2,Medium opening (Y16–Y25),1,bike_trips,53262.42842647108
+Stage 2,Medium opening (Y16–Y25),2,bike_trips,55192.40601818764
+Stage 2,Medium opening (Y16–Y25),3,bike_trips,56293.2979073786
+Stage 2,Medium opening (Y16–Y25),4,bike_trips,57223.132802256296
+Stage 2,Medium opening (Y16–Y25),5,bike_trips,58095.20727354824
+Stage 2,Medium opening (Y16–Y25),6,bike_trips,59004.31416137758
+Stage 2,Medium opening (Y16–Y25),7,bike_trips,59941.665083390464
+Stage 2,Medium opening (Y16–Y25),8,bike_trips,60809.33424288291
+Stage 2,Medium opening (Y16–Y25),9,bike_trips,61665.83458845309
+Stage 2,Medium opening (Y16–Y25),10,bike_trips,62515.26017651931
+Stage 2,Medium opening (Y16–Y25),11,bike_trips,63378.09226348904
+Stage 2,Medium opening (Y16–Y25),12,bike_trips,64231.261439524285
+Stage 2,Medium opening (Y16–Y25),13,bike_trips,65105.71504674105
+Stage 2,Medium opening (Y16–Y25),14,bike_trips,65957.8633781955
+Stage 2,Medium opening (Y16–Y25),15,bike_trips,66838.18461833367
+Stage 2,Medium opening (Y16–Y25),16,bike_trips,67747.37660146473
+Stage 2,Medium opening (Y16–Y25),17,bike_trips,68671.480589501
+Stage 2,Medium opening (Y16–Y25),18,bike_trips,69543.7686512893
+Stage 2,Medium opening (Y16–Y25),19,bike_trips,70542.97290480556
+Stage 2,Medium opening (Y16–Y25),20,bike_trips,71793.28209914007
+Stage 2,Medium opening (Y16–Y25),21,bike_trips,72651.48864337664
+Stage 2,Medium opening (Y16–Y25),22,bike_trips,73506.93102421565
+Stage 2,Medium opening (Y16–Y25),23,bike_trips,74362.9937438711
+Stage 2,Medium opening (Y16–Y25),24,bike_trips,75219.84797916807
+Stage 2,Medium opening (Y16–Y25),25,bike_trips,76077.644163492
+Stage 2,Medium opening (Y16–Y25),26,bike_trips,76936.51517364367
+Stage 2,Medium opening (Y16–Y25),27,bike_trips,77849.03841722007
+Stage 2,Medium opening (Y16–Y25),28,bike_trips,78775.25922300757
+Stage 2,Medium opening (Y16–Y25),29,bike_trips,79704.19845299046
+Stage 2,Medium opening (Y16–Y25),30,bike_trips,80639.44367066151
+Stage 2,Medium opening (Y16–Y25),31,bike_trips,81580.10640717279
+Stage 2,Medium opening (Y16–Y25),32,bike_trips,82523.62403237086
+Stage 2,Medium opening (Y16–Y25),33,bike_trips,83470.04436943092
+Stage 2,Medium opening (Y16–Y25),34,bike_trips,84410.1204107667
+Stage 2,Medium opening (Y16–Y25),35,bike_trips,85320.14997532708
+Stage 2,Medium opening (Y16–Y25),36,bike_trips,86232.48220497306
+Stage 2,Medium opening (Y16–Y25),37,bike_trips,87147.1586432139
+Stage 2,Medium opening (Y16–Y25),38,bike_trips,88064.21738410261
+Stage 2,Medium opening (Y16–Y25),39,bike_trips,88983.6934271833
+Stage 2,Medium opening (Y16–Y25),40,bike_trips,89905.61898829357
+Stage 2,Medium opening (Y16–Y25),1,bike_share_trips,0.1687595759995706
+Stage 2,Medium opening (Y16–Y25),2,bike_share_trips,0.1737082184631879
+Stage 2,Medium opening (Y16–Y25),3,bike_share_trips,0.17613084359719905
+Stage 2,Medium opening (Y16–Y25),4,bike_share_trips,0.17826576388225115
+Stage 2,Medium opening (Y16–Y25),5,bike_share_trips,0.18018363902929746
+Stage 2,Medium opening (Y16–Y25),6,bike_share_trips,0.18192281727011012
+Stage 2,Medium opening (Y16–Y25),7,bike_share_trips,0.18357137892685904
+Stage 2,Medium opening (Y16–Y25),8,bike_share_trips,0.18525693809438515
+Stage 2,Medium opening (Y16–Y25),9,bike_share_trips,0.18691735953640354
+Stage 2,Medium opening (Y16–Y25),10,bike_share_trips,0.18838179100660152
+Stage 2,Medium opening (Y16–Y25),11,bike_share_trips,0.18981469665506417
+Stage 2,Medium opening (Y16–Y25),12,bike_share_trips,0.19122111132513087
+Stage 2,Medium opening (Y16–Y25),13,bike_share_trips,0.1926048951358736
+Stage 2,Medium opening (Y16–Y25),14,bike_share_trips,0.19396908035481542
+Stage 2,Medium opening (Y16–Y25),15,bike_share_trips,0.19541575148921297
+Stage 2,Medium opening (Y16–Y25),16,bike_share_trips,0.19728544845767818
+Stage 2,Medium opening (Y16–Y25),17,bike_share_trips,0.1986800597245269
+Stage 2,Medium opening (Y16–Y25),18,bike_share_trips,0.20015011236276314
+Stage 2,Medium opening (Y16–Y25),19,bike_share_trips,0.20149278829768838
+Stage 2,Medium opening (Y16–Y25),20,bike_share_trips,0.20294212539213485
+Stage 2,Medium opening (Y16–Y25),21,bike_share_trips,0.20579419301982013
+Stage 2,Medium opening (Y16–Y25),22,bike_share_trips,0.20719008925638077
+Stage 2,Medium opening (Y16–Y25),23,bike_share_trips,0.20869042761090495
+Stage 2,Medium opening (Y16–Y25),24,bike_share_trips,0.21013461304030762
+Stage 2,Medium opening (Y16–Y25),25,bike_share_trips,0.21143574250555522
+Stage 2,Medium opening (Y16–Y25),26,bike_share_trips,0.21272840198972556
+Stage 2,Medium opening (Y16–Y25),27,bike_share_trips,0.21401312662406136
+Stage 2,Medium opening (Y16–Y25),28,bike_share_trips,0.21529039824019433
+Stage 2,Medium opening (Y16–Y25),29,bike_share_trips,0.2165736474095819
+Stage 2,Medium opening (Y16–Y25),30,bike_share_trips,0.21792198826307518
+Stage 2,Medium opening (Y16–Y25),31,bike_share_trips,0.2192639528240214
+Stage 2,Medium opening (Y16–Y25),32,bike_share_trips,0.22059987761688532
+Stage 2,Medium opening (Y16–Y25),33,bike_share_trips,0.2219300712641096
+Stage 2,Medium opening (Y16–Y25),34,bike_share_trips,0.22332268005996234
+Stage 2,Medium opening (Y16–Y25),35,bike_share_trips,0.2248128258102849
+Stage 2,Medium opening (Y16–Y25),36,bike_share_trips,0.22629982020723294
+Stage 2,Medium opening (Y16–Y25),37,bike_share_trips,0.22778381698857
+Stage 2,Medium opening (Y16–Y25),38,bike_share_trips,0.22926675751268877
+Stage 2,Medium opening (Y16–Y25),39,bike_share_trips,0.23075363123770573
+Stage 2,Medium opening (Y16–Y25),40,bike_share_trips,0.23223786896430887
+Stage 2,Late opening (> Y25),1,bike_trips,53262.42842647108
+Stage 2,Late opening (> Y25),2,bike_trips,54773.26676722472
+Stage 2,Late opening (> Y25),3,bike_trips,55478.03031076265
+Stage 2,Late opening (> Y25),4,bike_trips,56093.14470067695
+Stage 2,Late opening (> Y25),5,bike_trips,56665.50379337828
+Stage 2,Late opening (> Y25),6,bike_trips,57250.202432213795
+Stage 2,Late opening (> Y25),7,bike_trips,57788.851338141096
+Stage 2,Late opening (> Y25),8,bike_trips,58329.43239769065
+Stage 2,Late opening (> Y25),9,bike_trips,58860.6674708439
+Stage 2,Late opening (> Y25),10,bike_trips,59384.662048407765
+Stage 2,Late opening (> Y25),11,bike_trips,59902.92047656589
+Stage 2,Late opening (> Y25),12,bike_trips,60416.558809343675
+Stage 2,Late opening (> Y25),13,bike_trips,60920.40587559911
+Stage 2,Late opening (> Y25),14,bike_trips,61391.711189589405
+Stage 2,Late opening (> Y25),15,bike_trips,61859.40011184901
+Stage 2,Late opening (> Y25),16,bike_trips,62384.31377124933
+Stage 2,Late opening (> Y25),17,bike_trips,62854.18245995437
+Stage 2,Late opening (> Y25),18,bike_trips,63330.30195693878
+Stage 2,Late opening (> Y25),19,bike_trips,63818.35811466686
+Stage 2,Late opening (> Y25),20,bike_trips,64258.97448597966
+Stage 2,Late opening (> Y25),21,bike_trips,64707.54174924484
+Stage 2,Late opening (> Y25),22,bike_trips,65165.041848654495
+Stage 2,Late opening (> Y25),23,bike_trips,65631.011446925
+Stage 2,Late opening (> Y25),24,bike_trips,66151.97394912523
+Stage 2,Late opening (> Y25),25,bike_trips,66656.64708571859
+Stage 2,Late opening (> Y25),26,bike_trips,67136.00326332958
+Stage 2,Late opening (> Y25),27,bike_trips,67614.92159470386
+Stage 2,Late opening (> Y25),28,bike_trips,68067.97452159679
+Stage 2,Late opening (> Y25),29,bike_trips,68969.38265348901
+Stage 2,Late opening (> Y25),30,bike_trips,69469.38729563348
+Stage 2,Late opening (> Y25),31,bike_trips,69962.71596384306
+Stage 2,Late opening (> Y25),32,bike_trips,70337.9525654271
+Stage 2,Late opening (> Y25),33,bike_trips,70804.6144987756
+Stage 2,Late opening (> Y25),34,bike_trips,71270.35922047855
+Stage 2,Late opening (> Y25),35,bike_trips,71712.12840185319
+Stage 2,Late opening (> Y25),36,bike_trips,72126.6143487343
+Stage 2,Late opening (> Y25),37,bike_trips,72592.06082358556
+Stage 2,Late opening (> Y25),38,bike_trips,73101.41601635939
+Stage 2,Late opening (> Y25),39,bike_trips,73586.9556691397
+Stage 2,Late opening (> Y25),40,bike_trips,74048.12588671889
+Stage 2,Late opening (> Y25),1,bike_share_trips,0.1687595759995706
+Stage 2,Late opening (> Y25),2,bike_share_trips,0.1730856457591859
+Stage 2,Late opening (> Y25),3,bike_share_trips,0.17504498714647276
+Stage 2,Late opening (> Y25),4,bike_share_trips,0.17649365929669575
+Stage 2,Late opening (> Y25),5,bike_share_trips,0.1775960680117857
+Stage 2,Late opening (> Y25),6,bike_share_trips,0.17873019490590283
+Stage 2,Late opening (> Y25),7,bike_share_trips,0.17971544672646225
+Stage 2,Late opening (> Y25),8,bike_share_trips,0.18062567645106065
+Stage 2,Late opening (> Y25),9,bike_share_trips,0.18154678819983328
+Stage 2,Late opening (> Y25),10,bike_share_trips,0.18243344751597657
+Stage 2,Late opening (> Y25),11,bike_share_trips,0.18335380844743104
+Stage 2,Late opening (> Y25),12,bike_share_trips,0.18442644763245986
+Stage 2,Late opening (> Y25),13,bike_share_trips,0.18548637936074452
+Stage 2,Late opening (> Y25),14,bike_share_trips,0.18653528092974833
+Stage 2,Late opening (> Y25),15,bike_share_trips,0.1873914719894891
+Stage 2,Late opening (> Y25),16,bike_share_trips,0.18817286300545616
+Stage 2,Late opening (> Y25),17,bike_share_trips,0.18894053089230034
+Stage 2,Late opening (> Y25),18,bike_share_trips,0.1896958244161632
+Stage 2,Late opening (> Y25),19,bike_share_trips,0.19056209395574922
+Stage 2,Late opening (> Y25),20,bike_share_trips,0.19150023166753247
+Stage 2,Late opening (> Y25),21,bike_share_trips,0.19243218359677025
+Stage 2,Late opening (> Y25),22,bike_share_trips,0.1933583516363016
+Stage 2,Late opening (> Y25),23,bike_share_trips,0.19427997913445938
+Stage 2,Late opening (> Y25),24,bike_share_trips,0.19519739298099567
+Stage 2,Late opening (> Y25),25,bike_share_trips,0.19611088281279612
+Stage 2,Late opening (> Y25),26,bike_share_trips,0.19702070658708026
+Stage 2,Late opening (> Y25),27,bike_share_trips,0.19786129208418202
+Stage 2,Late opening (> Y25),28,bike_share_trips,0.19867588792522847
+Stage 2,Late opening (> Y25),29,bike_share_trips,0.19950807769850212
+Stage 2,Late opening (> Y25),30,bike_share_trips,0.20033553819133823
+Stage 2,Late opening (> Y25),31,bike_share_trips,0.20115853191557762
+Stage 2,Late opening (> Y25),32,bike_share_trips,0.20197729845691698
+Stage 2,Late opening (> Y25),33,bike_share_trips,0.2028523389774253
+Stage 2,Late opening (> Y25),34,bike_share_trips,0.20392810024364313
+Stage 2,Late opening (> Y25),35,bike_share_trips,0.2047087594649159
+Stage 2,Late opening (> Y25),36,bike_share_trips,0.20548564437329775
+Stage 2,Late opening (> Y25),37,bike_share_trips,0.20625893342945303
+Stage 2,Late opening (> Y25),38,bike_share_trips,0.2070287920773771
+Stage 2,Late opening (> Y25),39,bike_share_trips,0.20779537401147666
+Stage 2,Late opening (> Y25),40,bike_share_trips,0.20967745048362235
